@@ -11,6 +11,13 @@
 <meta property="og:url" content="https://pkh70837083.github.io/baby-naming/">
 <meta name="theme-color" content="#1B2B45">
 <style>
+/* ---------- 한글 어절 보호 (전역) ---------- */
+html, body, body * {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+button, input, select, textarea { word-break: keep-all; overflow-wrap: break-word; }
+
 :root {
   --paper: #F5EFE0;
   --paper-2: #FBF7EC;
@@ -44,6 +51,7 @@
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
+html, body { max-width: 100%; overflow-x: clip; }
 body {
   margin: 0;
   color: var(--ink);
@@ -63,13 +71,15 @@ button, select, input { font: inherit; }
 button { color: inherit; }
 a { color: var(--navy); }
 
-.app { max-width: 760px; margin: 0 auto; padding: 14px 14px calc(40px + env(safe-area-inset-bottom)); display: grid; gap: 14px; }
+.app { max-width: 760px; margin: 0 auto; padding: 14px 14px calc(40px + env(safe-area-inset-bottom)); display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.app > * { min-width: 0; max-width: 100%; }
 
 /* ---------- 상단 상호 링크 ---------- */
 .topbar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 2px 4px; font-size: 12px; color: var(--quiet); }
 .topbar .tb-label { font-weight: 700; color: var(--gold); letter-spacing: .04em; }
 .topbar a { color: var(--quiet); text-decoration: none; padding: 6px 8px; border-radius: 999px; background: rgba(255,253,248,.7); border: 1px solid var(--line); min-height: 32px; display: inline-flex; align-items: center; }
 .topbar a:hover { color: var(--navy); border-color: var(--line-strong); }
+.topbar .tb-current { color: #fff; background: var(--navy); border: 1px solid var(--navy); padding: 6px 10px; border-radius: 999px; min-height: 32px; display: inline-flex; align-items: center; font-weight: 800; }
 
 /* ---------- 헤더 ---------- */
 .hero { text-align: center; padding: 22px 18px 20px; background: linear-gradient(180deg, #FFFDF8 0%, #FAF4E4 100%); }
@@ -125,16 +135,27 @@ select:focus, input:focus { outline: 2px solid var(--gold); outline-offset: 0; }
 .chip:active { transform: scale(.97); }
 
 /* ---------- 추천 카드 ---------- */
-.rec-list { display: grid; gap: 10px; margin-top: 12px; }
-.rec { border: 1px solid var(--line); border-radius: 16px; padding: 12px 12px 10px; background: var(--paper-2); display: grid; gap: 8px; }
+.rec-topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 10px; margin-top: 12px; }
+.rec-summary { font-size: 13px; font-weight: 700; line-height: 1.45; color: var(--navy); min-width: 0; }
+.rec-summary .s70 { display: inline-block; margin-right: 5px; padding: 2px 8px; border-radius: 999px; background: var(--good-bg); color: var(--good); font-weight: 800; font-size: 12px; border: 1px solid rgba(23,104,59,.25); }
+.rec-summary b { color: var(--good); }
+.low-toggle { display: inline-flex; align-items: center; gap: 6px; min-height: 38px; padding: 6px 11px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--paper-2); font-size: 12.5px; font-weight: 700; color: var(--quiet); cursor: pointer; }
+.low-toggle input { width: 16px; height: 16px; margin: 0; padding: 0; min-height: 0; flex: none; accent-color: var(--navy); }
+.low-toggle b { color: var(--faint); font-weight: 700; }
+.low-toggle:has(input:checked) { border-color: var(--navy); color: var(--navy); background: var(--card); }
+.rec-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: 10px; }
+.rec { border: 1px solid var(--line); border-radius: 16px; padding: 12px 12px 10px; background: var(--paper-2); display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; min-width: 0; }
 .rec.is-in { border-color: rgba(23,104,59,.45); background: #F8FBF4; }
-.rec-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-.rec-name { font-family: var(--serif); font-size: 22px; font-weight: 800; color: var(--navy); letter-spacing: .02em; line-height: 1.15; }
+.rec-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; min-width: 0; }
+.rec-top > div:first-child { flex: 1 1 auto; min-width: 0; }
+.rec-name { font-family: var(--serif); font-size: 22px; font-weight: 800; color: var(--navy); letter-spacing: .02em; line-height: 1.15; min-width: 0; }
 .rec-name .hj { font-size: 14px; color: var(--quiet); margin-left: 8px; letter-spacing: .14em; font-weight: 600; }
 .rec-meta { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 4px; font-size: 11.5px; }
-.tag { padding: 2px 8px; border-radius: 999px; font-weight: 700; background: var(--gold-bg); color: var(--gold); }
+.tag { padding: 2px 8px; border-radius: 999px; font-weight: 700; background: var(--gold-bg); color: var(--gold); max-width: 100%; }
 .tag.sex { background: var(--fill); color: var(--quiet); }
 .tag.src-modern { background: rgba(27,43,69,.08); color: var(--navy); }
+.tag.good70 { background: var(--good-bg); color: var(--good); }
+.tag.low70 { background: var(--warn-bg); color: var(--warn); }
 .score-ring { flex: none; width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; text-align: center; line-height: 1.05; border: 2.5px solid currentColor; }
 .score-ring b { font-size: 19px; font-weight: 800; }
 .score-ring small { display: block; font-size: 9.5px; font-weight: 700; }
@@ -142,8 +163,8 @@ select:focus, input:focus { outline: 2px solid var(--gold); outline-offset: 0; }
 .score-ring.m { color: var(--mid); background: var(--mid-bg); }
 .score-ring.w { color: var(--warn); background: var(--warn-bg); }
 
-.suri-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; }
-.suri { border-radius: 9px; padding: 5px 3px; text-align: center; background: var(--card); border: 1px solid var(--line); }
+.suri-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; min-width: 0; }
+.suri { border-radius: 9px; padding: 5px 3px; text-align: center; background: var(--card); border: 1px solid var(--line); min-width: 0; }
 .suri em { display: block; font-style: normal; font-size: 10.5px; color: var(--faint); font-weight: 700; }
 .suri b { font-size: 15px; font-weight: 800; }
 .suri span { font-size: 10.5px; font-weight: 800; margin-left: 2px; }
@@ -151,7 +172,7 @@ select:focus, input:focus { outline: 2px solid var(--gold); outline-offset: 0; }
 .suri.m b, .suri.m span { color: var(--mid); }
 .suri.w b, .suri.w span { color: var(--warn); }
 
-.flow { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; font-size: 12px; }
+.flow { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; font-size: 12px; min-width: 0; }
 .flow .el { font-weight: 800; padding: 2px 7px; border-radius: 7px; background: var(--card); border: 1px solid var(--line); }
 .flow .el small { font-weight: 700; font-size: 10.5px; margin-left: 2px; }
 .el-木 { color: var(--wood); } .el-火 { color: var(--fire); } .el-土 { color: var(--earth); } .el-金 { color: var(--metal); } .el-水 { color: var(--water); }
@@ -162,7 +183,7 @@ select:focus, input:focus { outline: 2px solid var(--gold); outline-offset: 0; }
 .flow .yy { margin-left: auto; font-weight: 700; color: var(--quiet); }
 
 .rec-note { margin: 0; font-size: 12.5px; line-height: 1.55; color: var(--ink-soft); }
-.rec-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.rec-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
 .grade { font-size: 12px; font-weight: 800; }
 .grade.g { color: var(--good); } .grade.m { color: var(--mid); } .grade.w { color: var(--warn); }
 .btn-add { border: 1px solid var(--navy); background: var(--card); color: var(--navy); font-size: 13px; font-weight: 800; border-radius: 10px; padding: 8px 13px; cursor: pointer; min-height: 40px; }
@@ -239,13 +260,15 @@ table.cmp td.g .v { color: var(--good); } table.cmp td.m .v { color: var(--mid);
 @media (max-width: 480px) { .link-grid { grid-template-columns: 1fr; } }
 .link-card { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper-2); text-decoration: none; color: inherit; min-height: 52px; }
 .link-card:hover { border-color: var(--line-strong); }
+.link-card.is-current { border-color: var(--navy); background: linear-gradient(180deg, #FFFDF8, #F3ECDB); box-shadow: inset 0 0 0 1px var(--navy); }
+.link-card.is-current b { color: var(--navy); }
 .link-card .ic { font-size: 20px; }
 .link-card b { display: block; font-size: 13.5px; color: var(--navy); }
 .link-card span { font-size: 11.5px; color: var(--quiet); }
 
 /* ---------- 유튜브 구독 안내 ---------- */
-.yt-sub { display: grid; gap: 11px; justify-items: center; text-align: center; padding: 18px 16px 17px; border-radius: 20px; border: 1px solid var(--line-strong); background: linear-gradient(180deg, #FFFDF8 0%, #F6EEDB 100%); box-shadow: 0 6px 18px rgba(70, 55, 20, .05); }
-.yt-sub .yt-lead { margin: 0; font-size: 14px; line-height: 1.7; color: var(--ink-soft); max-width: 32em; }
+.yt-sub { display: grid; gap: 11px; justify-items: center; text-align: center; padding: 18px 16px 17px; border-radius: 20px; border: 1px solid var(--line-strong); background: linear-gradient(180deg, #FFFDF8 0%, #F6EEDB 100%); box-shadow: 0 6px 18px rgba(70, 55, 20, .05); word-break: keep-all; overflow-wrap: break-word; }
+.yt-sub .yt-lead { margin: 0; font-size: 14px; line-height: 1.7; color: var(--ink-soft); max-width: 36em; word-break: keep-all; overflow-wrap: break-word; }
 .yt-sub .yt-lead b { color: var(--navy); font-weight: 800; }
 .yt-sub .yt-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 12px 18px; border-radius: 14px; background: var(--navy); color: #F1DC9F; border: 1.5px solid var(--gold-2); font-size: 14.5px; font-weight: 800; text-decoration: none; box-shadow: 0 6px 16px rgba(27, 43, 69, .18); letter-spacing: -.01em; }
 .yt-sub .yt-btn span { color: #E8C06A; font-size: 12px; }
@@ -261,6 +284,16 @@ table.cmp td.g .v { color: var(--good); } table.cmp td.m .v { color: var(--mid);
 .foot-brand .fb-seal svg { width: 54px; height: 54px; display: block; }
 .disclaimer { font-size: 12px; color: var(--faint); line-height: 1.6; padding: 0 4px; margin: 0; }
 
+/* ---------- 데스크톱(PC) 넓은 화면 ---------- */
+@media (min-width: 1024px) {
+  .app { max-width: 880px; padding-left: 20px; padding-right: 20px; }
+  .rec { padding: 14px 16px 12px; }
+  .suri { padding: 7px 5px; }
+  .suri b { font-size: 17px; }
+  .flow { font-size: 13px; }
+  .rec-note { font-size: 13.5px; }
+}
+
 /* ---------- 토스트 ---------- */
 .toast { position: fixed; left: 50%; bottom: calc(22px + env(safe-area-inset-bottom)); transform: translate(-50%, 16px); background: var(--navy); color: #fff; font-size: 13.5px; font-weight: 700; padding: 11px 16px; border-radius: 999px; box-shadow: 0 10px 22px rgba(0,0,0,.2); opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; z-index: 50; max-width: calc(100vw - 32px); text-align: center; }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
@@ -270,7 +303,8 @@ table.cmp td.g .v { color: var(--good); } table.cmp td.m .v { color: var(--mid);
    ========================================================= */
 #printSheet { display: none; }
 
-.ps { color: #1d1c1a; font-family: "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; font-size: 10.5pt; line-height: 1.5; }
+.ps { color: #1d1c1a; font-family: "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; font-size: 10.5pt; line-height: 1.5; word-break: keep-all; overflow-wrap: break-word; }
+.ps * { word-break: keep-all; overflow-wrap: break-word; }
 .ps-head { position: relative; text-align: center; padding-bottom: 9px; margin-bottom: 12px; border-bottom: 2.5px solid var(--navy); }
 .ps-label { font-size: 8pt; font-weight: 700; letter-spacing: .34em; color: var(--gold); }
 .ps-head h1 { margin: 3px 0 0; font-family: var(--serif); font-size: 25pt; font-weight: 800; letter-spacing: .06em; color: var(--navy); }
@@ -283,6 +317,7 @@ table.cmp td.g .v { color: var(--good); } table.cmp td.m .v { color: var(--mid);
 .ps-no { font-size: 8.5pt; font-weight: 800; color: #fff; background: var(--navy); padding: 1px 8px; border-radius: 999px; letter-spacing: .04em; }
 .ps-name { font-family: var(--serif); font-size: 17pt; font-weight: 800; letter-spacing: .05em; color: var(--navy); }
 .ps-hanja { font-family: var(--serif); font-size: 11.5pt; color: var(--ink-soft); letter-spacing: .16em; }
+.ps-sex { font-size: 8.5pt; font-weight: 700; color: var(--quiet); border: 1px solid var(--line-strong); border-radius: 999px; padding: 0 7px; }
 .ps-score { margin-left: auto; font-size: 9.5pt; font-weight: 800; color: var(--navy); }
 .ps-suri-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; margin: 5px 0 6px; }
 .ps-suri { border: 1px solid var(--line); border-radius: 6px; padding: 4px 3px 3px; text-align: center; background: #fff; }
@@ -324,10 +359,11 @@ table.cmp td.g .v { color: var(--good); } table.cmp td.m .v { color: var(--mid);
   <nav class="topbar" aria-label="함께 보면 좋은 무료 웹앱">
     <span class="tb-label">무료 웹앱</span>
     <a href="https://pkh70837083.github.io/naming/" target="_blank" rel="noopener">✍️ 태준선생 성명학</a>
-    <a href="https://pkh70837083.github.io/fortune/" target="_blank" rel="noopener">🔮 2027 신년운세</a>
-    <a href="https://pkh70837083.github.io/gift/" target="_blank" rel="noopener">🎁 연말연시 선물함</a>
-    <a href="https://pkh70837083.github.io/fuel/" target="_blank" rel="noopener">⛽ 4km 최저가 주유·충전</a>
-    <a href="https://pkh70837083.github.io/food/" target="_blank" rel="noopener">🍽️ 주변 맛집</a>
+    <span class="tb-current" aria-current="page">👶 태준선생 작명 재능기부</span>
+    <a href="https://pkh70837083.github.io/fortune/" target="_blank" rel="noopener">🔮 태준선생 2027 신년운세</a>
+    <a href="https://pkh70837083.github.io/fuel/" target="_blank" rel="noopener">⛽ 태준선생 4km 최저가 주유·충전</a>
+    <a href="https://pkh70837083.github.io/food/" target="_blank" rel="noopener">🍽️ 태준선생 주변 맛집</a>
+    <a href="https://pkh70837083.github.io/gift/" target="_blank" rel="noopener">🎁 태준선생 연말연시 선물함</a>
   </nav>
 
   <header class="hero card">
@@ -370,14 +406,14 @@ table.cmp td.g .v { color: var(--good); } table.cmp td.m .v { color: var(--mid);
   <section class="card" id="step2" aria-labelledby="step2Title">
     <div class="step-head">
       <span class="step-no">2</span>
-      <h2 id="step2Title">역사·현대 인물 이름 맞춤 추천 <small>81수리 4격·음양·발음오행을 합산해 길한 순서로</small></h2>
+      <h2 id="step2Title">역사·현대 인물 이름 맞춤 추천 <small>81수리 4격·음양·발음오행을 합산해 70점 이상 길한 순서로</small></h2>
     </div>
     <div class="filters">
-      <div class="chip-row" id="genderFilter" role="group" aria-label="성별 필터">
+      <div class="chip-row" id="genderFilter" role="group" aria-label="이름 성별 필터">
         <button type="button" class="chip active" data-g="전체">전체</button>
-        <button type="button" class="chip" data-g="남">남아</button>
-        <button type="button" class="chip" data-g="여">여아</button>
-        <button type="button" class="chip" data-g="중">중성</button>
+        <button type="button" class="chip" data-g="남">남자 이름</button>
+        <button type="button" class="chip" data-g="여">여자 이름</button>
+        <button type="button" class="chip" data-g="중">남녀 모두</button>
       </div>
       <div class="chip-row" id="sourceFilter" role="group" aria-label="이름 출처 필터">
         <button type="button" class="chip active" data-src="전체">전체</button>
@@ -385,10 +421,17 @@ table.cmp td.g .v { color: var(--good); } table.cmp td.m .v { color: var(--mid);
         <button type="button" class="chip" data-src="감각">요즘 감각 인기 조합</button>
       </div>
     </div>
+    <div class="rec-topbar" id="recTopbar">
+      <div id="recSummary" class="rec-summary" aria-live="polite"></div>
+      <label class="low-toggle" for="showLowToggle">
+        <input type="checkbox" id="showLowToggle">
+        <span>70점 미만 참고 이름도 보기 <b id="lowCount"></b></span>
+      </label>
+    </div>
     <div id="recList" class="rec-list"></div>
     <button type="button" id="moreRecBtn" class="btn-ghost">더 보기</button>
     <p class="hint" id="recCount"></p>
-    <p class="hint">※ 존경받는 학자·발명가·독립운동가·예술가·과학자·기업인 <b>64명</b>의 이름과 요즘 감각의 인명용 조합 <b>48개</b>를 <b>선택하신 성씨에 맞춰 점수를 다시 계산</b>한 추천입니다. 이름이 한 글자인 인물(세종·허준·김구 등)과 세 글자인 인물(신사임당)은 두 글자 이름 추천에서 제외했고, 정치·사회적으로 논란이 있는 인물은 넣지 않았습니다.</p>
+    <p class="hint">※ 존경받는 학자·발명가·독립운동가·예술가·과학자·기업인·체육인·문화예술인 <b id="figCount">88명</b>의 이름과 요즘 감각의 인명용 조합 <b id="modernCount">48개</b>를 <b>선택하신 성씨에 맞춰 점수를 다시 계산</b>한 추천입니다. 기본으로는 <b>70점 이상</b> 길한 이름만 먼저 보여 드리며, 이름이 한 글자인 인물(세종·허준·김구 등)과 세 글자인 인물(신사임당) 그리고 공식 한자가 확인되지 않은 이름은 두 글자 이름 추천에서 제외했고, 정치인과 사회적으로 논란이 있는 인물은 넣지 않았습니다.</p>
   </section>
 
   <!-- 3단계 — 직접 조합기 -->
@@ -453,16 +496,17 @@ table.cmp td.g .v { color: var(--good); } table.cmp td.m .v { color: var(--mid);
     <h2>함께 보면 좋은 무료 웹앱</h2>
     <div class="link-grid">
       <a class="link-card" href="https://pkh70837083.github.io/naming/" target="_blank" rel="noopener"><span class="ic">✍️</span><span><b>태준선생 성명학</b><span>내 이름 발음오행·81수리 4격 풀이</span></span></a>
+      <div class="link-card is-current" aria-current="page"><span class="ic">👶</span><span><b>태준선생 작명 재능기부</b><span>지금 보시는 무료 아기 작명 앱</span></span></div>
       <a class="link-card" href="https://pkh70837083.github.io/fortune/" target="_blank" rel="noopener"><span class="ic">🔮</span><span><b>태준선생 2027 신년운세</b><span>토정비결·타로·기문·별자리</span></span></a>
-      <a class="link-card" href="https://pkh70837083.github.io/gift/" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>태준선생 연말연시 선물함</b><span>무료 앱 4종과 연말 체크리스트</span></span></a>
-      <a class="link-card" href="https://pkh70837083.github.io/fuel/" target="_blank" rel="noopener"><span class="ic">⛽</span><span><b>4km 최저가 주유·충전</b><span>내 위치 반경 4km 최저가</span></span></a>
+      <a class="link-card" href="https://pkh70837083.github.io/fuel/" target="_blank" rel="noopener"><span class="ic">⛽</span><span><b>태준선생 4km 최저가 주유·충전</b><span>내 위치 반경 4km 최저가</span></span></a>
       <a class="link-card" href="https://pkh70837083.github.io/food/" target="_blank" rel="noopener"><span class="ic">🍽️</span><span><b>태준선생 주변 맛집</b><span>국내·해외 인기 맛집</span></span></a>
-      <a class="link-card" href="https://kmong.com/@태준선생" target="_blank" rel="noopener"><span class="ic">📚</span><span><b>크몽 전자책</b><span>태준선생의 실무·인생 시리즈</span></span></a>
+      <a class="link-card" href="https://pkh70837083.github.io/gift/" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>태준선생 연말연시 선물함</b><span>무료 앱과 연말 체크리스트</span></span></a>
     </div>
+    <p class="hint">📚 <a href="https://kmong.com/@태준선생" target="_blank" rel="noopener">태준선생 크몽 전자책</a> — 태준선생의 실무·인생 시리즈</p>
   </section>
 
   <section class="yt-sub" aria-label="유튜브 태준 선생 구독 안내">
-    <p class="yt-lead">다음엔 또 어떤 무료 앱이 나올까 궁금하시다면 — 유튜브 <b>‘태준 선생’</b>을 구독해 주세요.<br>새로운 무료 도구와 생활에 보탬 되는 지혜를 가장 먼저 만나 보실 수 있게 가까이서 챙겨 드리겠습니다.</p>
+    <p class="yt-lead">다음엔 또 어떤 무료 앱이 나올까 궁금하시다면 —<br>유튜브 <b>‘태준 선생’</b>을 구독해 주세요.<br><span style="display:block;height:4px"></span>새로운 무료 도구와 생활에 보탬 되는 지혜를<br>가장 먼저 만나 보실 수 있게 가까이서 챙겨 드리겠습니다.</p>
     <a class="yt-btn" href="https://www.youtube.com/@taejun7499" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> 유튜브 ‘태준 선생’ 구독하러 가기 →</a>
   </section>
 
@@ -503,6 +547,7 @@ const HANJA_ROWS = [
   ["江","강","강물",7,"水","중"],
   ["康","강","편안할",11,"木","중"],
   ["俊","준","준걸",9,"火","남"],
+  ["峻","준","높을·험할",10,"土","남"],
   ["東","동","동녘",8,"木","남"],
   ["大","대","큰",3,"火","중"],
   ["德","덕","덕",15,"火","중"],
@@ -514,6 +559,7 @@ const HANJA_ROWS = [
   ["再","재","두 번",6,"土","중"],
   ["孝","효","효도",7,"木","중"],
   ["成","성","이룰",7,"火","중"],
+  ["星","성","별",9,"火","중"],
   ["佐","좌","도울",7,"金","남"],
   ["次","차","버금",6,"水","중"],
   ["殷","은","성대함",10,"土","중"],
@@ -541,6 +587,7 @@ const HANJA_ROWS = [
   ["光","광","빛",6,"火","중"],
   ["郭","곽","성(성씨)",15,"土","중"],
   ["國","국","나라",11,"土","남"],
+  ["權","권","권세",22,"木","중"],
   ["圭","규","홀(옥)",6,"金","남"],
   ["奎","규","별",9,"火","중"],
   ["根","근","뿌리",10,"木","남"],
@@ -601,6 +648,7 @@ const HANJA_ROWS = [
   ["美","미","아름다울",9,"水","여"],
   ["民","민","백성",5,"水","중"],
   ["敏","민","민첩할",11,"水","중"],
+  ["慜","민","총명할",15,"火","남"],
   ["珉","민","옥돌",10,"金","중"],
   ["旻","민","하늘",8,"火","중"],
   ["玟","민","옥돌",9,"金","중"],
@@ -693,6 +741,7 @@ const HANJA_ROWS = [
   ["深","심","깊을",12,"水","중"],
   ["沈","심","성(성씨)",8,"水","중"],
   ["娥","아","예쁠",10,"火","여"],
+  ["兒","아","아이",8,"木","중"],
   ["雅","아","우아할",12,"木","여"],
   ["安","안","편안",6,"土","중"],
   ["晏","안","화창할",10,"火","중"],
@@ -706,9 +755,11 @@ const HANJA_ROWS = [
   ["魚","어","물고기",11,"水","중"],
   ["彥","언","선비",9,"木","남"],
   ["女","여","계집",3,"水","여"],
+  ["汝","여","너",7,"水","여"],
   ["呂","여","성(성씨)",7,"水","중"],
   ["淵","연","못·깊을",12,"水","중"],
   ["娟","연","예쁠",10,"火","여"],
+  ["姸","연","고울",9,"土","여"],
   ["英","영","꽃부리",11,"木","여"],
   ["睿","예","슬기",14,"火","중"],
   ["禮","례","예도",18,"木","중"],
@@ -775,6 +826,7 @@ const HANJA_ROWS = [
   ["趙","조","성(성씨)",14,"火","중"],
   ["宗","종","마루·근본",8,"木","중"],
   ["鐘","종","종",20,"金","남"],
+  ["鍾","종","쇠북",17,"金","남"],
   ["周","주","두루",8,"金","중"],
   ["柱","주","기둥",9,"木","남"],
   ["珠","주","구슬",11,"金","여"],
@@ -825,6 +877,7 @@ const HANJA_ROWS = [
   ["親","친","친할",16,"木","중"],
   ["泰","태","클",9,"水","중"],
   ["太","태","클",4,"水","중"],
+  ["兌","태","기쁠·바꿀",7,"金","중"],
   ["澤","택","못",17,"水","중"],
   ["卓","탁","높을·성(성씨)",8,"火","남"],
   ["表","표","겉·성(성씨)",8,"木","중"],
@@ -954,7 +1007,31 @@ const FIGURES = [
   {h:["次","貞"], w:"박차정", r:"독립운동가", sex:"여", tr:"의열과 희생", why:"의열단 박차정 열사의 이름에서 따왔습니다. 버금(次)과 곧음(貞)을 담았습니다."},
   {h:["泰","榮"], w:"이태영", r:"여성 변호사 · 인권", sex:"여", tr:"정의와 용기", why:"한국 최초의 여성 변호사 이태영에서 따왔습니다. 클(泰)과 영화(榮)의 뜻을 담았습니다."},
   {h:["容","信"], w:"최용신", r:"농촌 계몽운동가", sex:"여", tr:"섬김과 실천", why:"샤갈골의 최용신 선생에서 따왔습니다. 담을(容)과 믿음(信)의 뜻을 담았습니다."},
-  {h:["基","玉"], w:"권기옥", r:"독립운동가 · 여성 비행사", sex:"여", tr:"하늘과 개척", why:"한국 최초의 여성 비행사 권기옥에서 따왔습니다. 터(基)와 구슬(玉)의 뜻을 담았습니다."}
+  {h:["基","玉"], w:"권기옥", r:"독립운동가 · 여성 비행사", sex:"여", tr:"하늘과 개척", why:"한국 최초의 여성 비행사 권기옥에서 따왔습니다. 터(基)와 구슬(玉)의 뜻을 담았습니다."},
+  {h:["智","星"], w:"박지성", r:"축구 선수 · 맨체스터 유나이티드", sex:"남", tr:"끈기와 팀을 위한 헌신", why:"2002 월드컵 4강과 맨체스터 유나이티드의 유럽 제패를 이끈 박지성의 이름에서 따왔습니다. 슬기(智)와 별(星)처럼 큰 무대에서 꾸준히 빛나는 사람을 기원합니다."},
+  {h:["贊","浩"], w:"박찬호", r:"야구 선수 · 메이저리그", sex:"남", tr:"도전과 개척", why:"한국인 최초의 메이저리거 박찬호의 이름에서 따왔습니다. 도울(贊)과 넓을(浩)로 큰 무대에 도전한 기상을 담았습니다."},
+  {h:["姸","兒"], w:"김연아", r:"피겨스케이팅 · 올림픽 금메달리스트", sex:"여", tr:"우아함과 절제된 노력", why:"밴쿠버 올림픽 금메달리스트 김연아의 이름에서 따왔습니다. 고울(姸)과 아이(兒)처럼 맑고 우아한 열정을 담았습니다."},
+  {h:["興","慜"], w:"손흥민", r:"축구 선수 · 대한민국 주장", sex:"남", tr:"성실함과 꾸준한 성장", why:"프리미어리그 득점왕에 오른 손흥민의 이름에서 따왔습니다. 일으킬(興)과 총명할(慜)의 뜻을 담았습니다."},
+  {h:["賢","振"], w:"류현진", r:"야구 선수 · 메이저리그", sex:"남", tr:"꾸준함과 위기 관리", why:"메이저리그 평균자책점 1위에 오른 류현진의 이름에서 따왔습니다. 어질(賢)과 떨칠(振)의 뜻을 담았습니다."},
+  {h:["俊","昊"], w:"봉준호", r:"영화감독 · 아카데미 작품상", sex:"남", tr:"상상력과 사회적 시선", why:"《기생충》으로 아카데미 작품상을 받은 봉준호 감독의 이름에서 따왔습니다. 빼어날(俊)과 하늘(昊)처럼 넓은 상상력을 담았습니다."},
+  {h:["贊","郁"], w:"박찬욱", r:"영화감독 · 칸 감독상", sex:"남", tr:"스타일과 집요함", why:"《올드보이》·《헤어질 결심》의 박찬욱 감독의 이름에서 따왔습니다. 도울(贊)과 향기(郁)처럼 오래 남는 작품을 기원합니다."},
+  {h:["國","鍾"], w:"이국종", r:"외상외과 의사 · 아주대학교병원", sex:"남", tr:"생명을 향한 책임", why:"중증외상 환자를 지켜 온 이국종 교수의 이름에서 따왔습니다. 나라(國)와 쇠북(鍾)처럼 묵직한 책임감을 담았습니다."},
+  {h:["權","澤"], w:"임권택", r:"영화감독 · 칸 감독상", sex:"남", tr:"전통과 예술혼", why:"《서편제》·《취화선》의 임권택 감독의 이름에서 따왔습니다. 권세(權)와 못(澤)의 깊은 예술혼을 담았습니다."},
+  {h:["秀","美"], w:"조수미", r:"소프라노 성악가", sex:"여", tr:"천상의 목소리와 겸손", why:"세계 무대에서 한국 성악을 알린 조수미의 이름에서 따왔습니다. 빼어날(秀)과 아름다움(美)을 담았습니다."},
+  {h:["明","勳"], w:"정명훈", r:"지휘자 · 피아니스트", sex:"남", tr:"음악성과 리더십", why:"세계 무대와 서울시향을 이끈 정명훈 지휘자의 이름에서 따왔습니다. 밝음(明)과 공훈(勳)의 뜻을 담았습니다."},
+  {h:["京","和"], w:"정경화", r:"바이올리니스트", sex:"여", tr:"정교함과 깊은 울림", why:"동양인 최초로 세계 무대를 연 바이올리니스트 정경화의 이름에서 따왔습니다. 서울(京)과 어울림(和)의 뜻을 담았습니다."},
+  {h:["壽","煥"], w:"김수환", r:"천주교 추기경", sex:"남", tr:"사랑과 나눔", why:"‘너희와 모든 이를 위하여’를 남긴 김수환 추기경의 이름에서 따왔습니다. 오래(壽)와 빛남(煥)의 넉넉한 사랑을 담았습니다."},
+  {h:["泰","錫"], w:"이태석", r:"사제 · 의사 · 수단 톤즈 봉사", sex:"남", tr:"섬김과 헌신", why:"수단 톤즈에서 병원과 학교를 세운 이태석 신부의 이름에서 따왔습니다. 클(泰)과 주석(錫)의 단단한 마음을 담았습니다."},
+  {h:["在","勝"], w:"정재승", r:"뇌과학자 · KAIST 교수", sex:"남", tr:"과학적 호기심과 소통", why:"뇌과학 대중화에 앞장선 정재승 교수의 이름에서 따왔습니다. 있을(在)과 이길(勝)의 뜻을 담았습니다."},
+  {h:["素","姸"], w:"이소연", r:"한국 최초 우주인 · 공학자", sex:"여", tr:"호기심과 용기", why:"한국 최초로 우주를 비행한 이소연 박사의 이름에서 따왔습니다. 본디(素)와 고울(姸)의 맑음을 담았습니다."},
+  {h:["泰","柱"], w:"나태주", r:"시인 · 풀꽃", sex:"남", tr:"소박함과 서정", why:"‘풀꽃’의 나태주 시인의 이름에서 따왔습니다. 클(泰)과 기둥(柱)처럼 곧고 따뜻한 마음을 담았습니다."},
+  {h:["英","夏"], w:"김영하", r:"소설가 · 《살인자의 기억법》", sex:"남", tr:"이야기와 관찰", why:"소설가 김영하의 이름에서 따왔습니다. 꽃부리(英)와 여름(夏)의 선명한 문장을 담았습니다."},
+  {h:["淑","善"], w:"안숙선", r:"판소리 명창 · 인간문화재", sex:"여", tr:"전통과 소리", why:"판소리 대명창 안숙선의 이름에서 따왔습니다. 맑을(淑)과 착할(善)의 깊은 울림을 담았습니다."},
+  {h:["裕","斌"], w:"신유빈", r:"탁구 선수 · 올림픽 메달리스트", sex:"여", tr:"패기와 매너", why:"올림픽에서 메달을 딴 탁구 선수 신유빈의 이름에서 따왔습니다. 넉넉할(裕)과 빛날(斌)의 뜻을 담았습니다."},
+  {h:["淸","俊"], w:"이청준", r:"소설가 · 《당신들의 천국》", sex:"남", tr:"지성과 문학", why:"‘서편제’ 원작의 소설가 이청준의 이름에서 따왔습니다. 맑을(淸)과 빼어날(俊)의 문장을 담았습니다."},
+  {h:["德","洙"], w:"김덕수", r:"사물놀이 명인 · 창시자", sex:"남", tr:"신명과 전통", why:"사물놀이를 창시한 김덕수 명인의 이름에서 따왔습니다. 덕(德)과 물가(洙)의 넓은 신명을 담았습니다."},
+  {h:["汝","貞"], w:"윤여정", r:"배우 · 아카데미 여우조연상", sex:"여", tr:"내공과 솔직함", why:"아카데미 여우조연상을 받은 윤여정 배우의 이름에서 따왔습니다. 너(汝)와 곧음(貞)의 당당함을 담았습니다."},
+  {h:["惠","子"], w:"김혜자", r:"배우 · 국민 배우", sex:"여", tr:"따뜻함과 인간미", why:"오랜 세월 사랑받아 온 ‘국민 배우’ 김혜자의 이름에서 따왔습니다. 은혜(惠)와 아이(子)의 따뜻한 마음을 담았습니다."}
 ];
 
 // 현대 감각의 인기 인명 조합 (성별: 남/여/중)
@@ -1125,7 +1202,7 @@ const MODERN = [
 
   // ---------- 상태 ----------
   const KEY = "tj_baby_naming_v1";
-  const DEFAULT_STATE = { surnameIdx: 2, custom: null, gender: "전체", source: "전체", recLimit: 12, cands: [], pick: { mid: null, end: null } };
+  const DEFAULT_STATE = { surnameIdx: 2, custom: null, gender: "전체", source: "전체", recLimit: 12, showLow: false, cands: [], pick: { mid: null, end: null } };
   let state = JSON.parse(JSON.stringify(DEFAULT_STATE));
 
   function surnameFromRow(row) {
@@ -1152,7 +1229,7 @@ const MODERN = [
     try {
       localStorage.setItem(KEY, JSON.stringify({
         surnameIdx: state.surnameIdx, custom: state.custom, gender: state.gender, source: state.source,
-        cands: state.cands, pick: state.pick
+        showLow: state.showLow, cands: state.cands, pick: state.pick
       }));
     } catch (e) {}
   }
@@ -1166,10 +1243,11 @@ const MODERN = [
       if (o.custom && typeof o.custom === "object") state.custom = { hangul: o.custom.hangul || "", hanja: o.custom.hanja || "", s: +o.custom.s || 0 };
       if (["전체", "남", "여", "중"].indexOf(o.gender) >= 0) state.gender = o.gender;
       if (["전체", "인물", "감각"].indexOf(o.source) >= 0) state.source = o.source;
+      if (typeof o.showLow === "boolean") state.showLow = o.showLow;
       if (Array.isArray(o.cands)) {
         state.cands = o.cands.filter(c => c && c.S && Array.isArray(c.h) && c.h.length === 2 && HANJA[c.h[0]] && HANJA[c.h[1]]).slice(0, 5).map(c => ({
           S: { hangul: c.S.hangul || "", hanja: c.S.hanja || "", s: +c.S.s || 0, mean: c.S.mean || "" },
-          h: [c.h[0], c.h[1]], note: c.note || ""
+          h: [c.h[0], c.h[1]], sex: c.sex || "", note: c.note || ""
         }));
       }
       if (o.pick && typeof o.pick === "object") {
@@ -1301,15 +1379,16 @@ const MODERN = [
     out.sort((a, b) => b.ev.score - a.ev.score || b.ev.goodCnt - a.ev.goodCnt || a.ev.full.localeCompare(b.ev.full, "ko"));
     return out;
   }
-  const SEX_LABEL = { 남: "남아", 여: "여아", 중: "중성" };
+  const SEX_LABEL = { 남: "남자 이름", 여: "여자 이름", 중: "남녀 모두" };
   function recCardHtml(r, S) {
     const inList = state.cands.some(c => candKey(c.S, c.h[0], c.h[1]) === candKey(S, r.g1.c, r.g2.c));
     const meta = r.src === "인물" ? `${r.who} · ${r.role}` : r.role;
+    const isGood = r.ev.score >= 70;
     return `<article class="rec ${inList ? "is-in" : ""}">
       <div class="rec-top">
         <div style="min-width:0">
           <div class="rec-name">${esc(r.ev.full)}<span class="hj">${esc(r.ev.hanja)}</span></div>
-          <div class="rec-meta"><span class="tag ${r.src === "감각" ? "src-modern" : ""}">${r.src === "인물" ? "인물" : "감각"} · ${esc(meta)}</span><span class="tag sex">${SEX_LABEL[r.sex] || r.sex}</span></div>
+          <div class="rec-meta"><span class="tag ${r.src === "감각" ? "src-modern" : ""}">${r.src === "인물" ? "인물" : "감각"} · ${esc(meta)}</span><span class="tag sex">${SEX_LABEL[r.sex] || r.sex}</span><span class="tag ${isGood ? "good70" : "low70"}">${isGood ? "70점 이상" : "70점 미만"}</span></div>
         </div>
         <div class="score-ring ${r.ev.gr.key}" title="종합 ${r.ev.score}점 (만점 100)"><span><b>${r.ev.score}</b><small>${r.ev.gr.short}</small></span></div>
       </div>
@@ -1318,7 +1397,7 @@ const MODERN = [
       <p class="rec-note">${esc(r.note)}</p>
       <div class="rec-foot">
         <span class="grade ${r.ev.gr.key}">${esc(r.ev.gr.label)}</span>
-        <button type="button" class="btn-add ${inList ? "added" : ""}" data-add="${r.g1.c}${r.g2.c}">${inList ? "✓ 담김" : "＋ 후보 담기"}</button>
+        <button type="button" class="btn-add ${inList ? "added" : ""}" data-add="${r.g1.c}${r.g2.c}" data-sex="${r.sex}">${inList ? "✓ 담김" : "＋ 후보 담기"}</button>
       </div>
     </article>`;
   }
@@ -1327,21 +1406,40 @@ const MODERN = [
     const listEl = document.getElementById("recList");
     const moreBtn = document.getElementById("moreRecBtn");
     const countEl = document.getElementById("recCount");
+    const sumEl = document.getElementById("recSummary");
+    const lowCountEl = document.getElementById("lowCount");
+    const toggleEl = document.getElementById("showLowToggle");
+    if (toggleEl) toggleEl.checked = !!state.showLow;
     const S = getS();
     if (!validS(S)) {
       listEl.innerHTML = `<div class="cand-empty">성씨 한글 1자와 원획수를 먼저 올바르게 입력해 주세요.</div>`;
       moreBtn.classList.add("hidden");
       countEl.textContent = "";
+      if (sumEl) sumEl.textContent = "";
+      if (lowCountEl) lowCountEl.textContent = "";
       return;
     }
     moreBtn.classList.remove("hidden");
     const all = buildRecs();
-    const shown = all.slice(0, state.recLimit);
-    listEl.innerHTML = shown.length ? shown.map(r => recCardHtml(r, S)).join("") : `<div class="cand-empty">조건에 맞는 이름이 없습니다. 필터를 바꿔 보세요.</div>`;
-    countEl.textContent = `${all.length}개 후보 중 ${shown.length}개 표시 · 점수(4격 60 + 발음오행 24 + 음양 16) 높은 순`;
-    if (all.length > state.recLimit) {
+    const good = all.filter(r => r.ev.score >= 70);
+    const low = all.filter(r => r.ev.score < 70);
+    const pool = state.showLow ? all : good;
+    const shown = pool.slice(0, state.recLimit);
+    if (shown.length) {
+      listEl.innerHTML = shown.map(r => recCardHtml(r, S)).join("");
+    } else {
+      listEl.innerHTML = `<div class="cand-empty">현재 성씨 기준 <b>70점 이상</b> 이름이 없습니다.<br>아래 <b>‘70점 미만 참고 이름도 보기’</b>를 체크하면 참고 이름 ${low.length}개를 볼 수 있습니다.</div>`;
+    }
+    if (sumEl) {
+      sumEl.innerHTML = state.showLow
+        ? `<span class="s70">70점 이상 ${good.length}개</span>현재 성씨 기준 <b>70점 이상 ${good.length}개</b> 포함 · 전체 ${all.length}개 보는 중`
+        : `<span class="s70">70점 이상</span>현재 성씨 기준 70점 이상 <b>${good.length}개</b> 추천 중`;
+    }
+    if (lowCountEl) lowCountEl.textContent = low.length ? `(${low.length}개)` : "(없음)";
+    countEl.textContent = `${pool.length}개 중 ${shown.length}개 표시 · 점수(4격 60 + 발음오행 24 + 음양 16) 높은 순`;
+    if (pool.length > state.recLimit) {
       moreBtn.classList.remove("disabled", "hidden");
-      moreBtn.textContent = `더 보기 (${all.length - state.recLimit}개 더)`; 
+      moreBtn.textContent = `더 보기 (${pool.length - state.recLimit}개 더)`;
     } else {
       moreBtn.classList.add("disabled");
       moreBtn.textContent = "모두 표시했습니다";
@@ -1350,6 +1448,11 @@ const MODERN = [
   document.getElementById("moreRecBtn").addEventListener("click", () => {
     state.recLimit += 12;
     renderRecs(false);
+  });
+  const showLowToggleEl = document.getElementById("showLowToggle");
+  if (showLowToggleEl) showLowToggleEl.addEventListener("change", () => {
+    state.showLow = showLowToggleEl.checked;
+    save(); renderRecs(true);
   });
   document.getElementById("genderFilter").addEventListener("click", e => {
     const b = e.target.closest("button[data-g]");
@@ -1369,7 +1472,7 @@ const MODERN = [
     const b = e.target.closest("button[data-add]");
     if (!b) return;
     const code = b.dataset.add;
-    addCandidate(code[0], code[1], noteForCode(code[0], code[1]));
+    addCandidate(code[0], code[1], noteForCode(code[0], code[1]), b.dataset.sex || "");
   });
 
   // ---------- 3단계: 직접 조합기 ----------
@@ -1459,7 +1562,7 @@ const MODERN = [
   });
 
   // ---------- 후보 ----------
-  function addCandidate(c1, c2, note) {
+  function addCandidate(c1, c2, note, sex) {
     const g1 = HANJA[c1], g2 = HANJA[c2];
     if (!g1 || !g2) return;
     const S = getS();
@@ -1469,7 +1572,7 @@ const MODERN = [
     if (state.cands.some(c => candKey(c.S, c.h[0], c.h[1]) === key)) { toast("이미 후보에 담긴 이름입니다."); return; }
     state.cands.push({
       S: { hangul: S.hangul, hanja: S.hanja, s: S.s, mean: S.mean },
-      h: [c1, c2], note: note || autoNote(g1, g2)
+      h: [c1, c2], sex: sex || "", note: note || autoNote(g1, g2)
     });
     save();
     renderRecs(false);
@@ -1481,7 +1584,7 @@ const MODERN = [
   function candidateRows() {
     return state.cands.map(c => {
       const g1 = HANJA[c.h[0]], g2 = HANJA[c.h[1]];
-      return { S: c.S, g1: g1, g2: g2, ev: evalName(c.S, g1, g2), note: c.note || autoNote(g1, g2) };
+      return { S: c.S, g1: g1, g2: g2, sex: c.sex || "", ev: evalName(c.S, g1, g2), note: c.note || autoNote(g1, g2) };
     });
   }
   function renderCandidates() {
@@ -1534,6 +1637,7 @@ const MODERN = [
           <span class="ps-no">후보 ${i + 1}</span>
           <strong class="ps-name">${esc(charsSpaced(r.ev.full))}</strong>
           <span class="ps-hanja">${esc(r.ev.hanja)}</span>
+          ${r.sex ? `<span class="ps-sex">${esc(SEX_LABEL[r.sex] || r.sex)}</span>` : ""}
           <span class="ps-score">종합 ${r.ev.score}점 · ${esc(r.ev.gr.label)}</span>
         </div>
         <div class="ps-suri-grid">
@@ -1667,6 +1771,10 @@ const MODERN = [
   // ---------- 초기화 ----------
   function init() {
     document.querySelectorAll(".js-seal").forEach(el => { el.innerHTML = SEAL_SVG; });
+    const figCountEl = document.getElementById("figCount");
+    const modernCountEl = document.getElementById("modernCount");
+    if (figCountEl) figCountEl.textContent = FIGURES.length + "명";
+    if (modernCountEl) modernCountEl.textContent = MODERN.length + "개";
     load();
     buildSurnameSelect();
     fillCombinerSelects("mid");
