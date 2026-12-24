@@ -332,15 +332,16 @@ table.cmp td.g .v { color: var(--good); } table.cmp td.m .v { color: var(--mid);
 
 .ps-disclaimer { margin-top: 10px; padding-top: 6px; border-top: 1px dotted var(--line-strong); font-size: 7.8pt; line-height: 1.55; color: var(--quiet); }
 
-.ps-sign { break-inside: avoid; page-break-inside: avoid; display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-top: 12px; padding-top: 10px; border-top: 2.5px solid var(--navy); }
-.ps-sign-left { display: grid; gap: 2px; }
+.ps-sign { break-inside: avoid; page-break-inside: avoid; margin-top: 12px; padding-top: 10px; border-top: 2.5px solid var(--navy); }
+.ps-sign-left { display: grid; gap: 2px; justify-items: start; }
+.ps-sign-row { display: flex; align-items: center; gap: 12px; }
 .ps-issued { font-size: 8.5pt; color: var(--quiet); letter-spacing: .02em; }
 .ps-signature { font-family: var(--serif); font-size: 22pt; font-weight: 800; letter-spacing: .2em; color: var(--navy); line-height: 1.2; }
 .ps-url { font-size: 8pt; color: var(--faint); }
 .ps-yt { font-size: 8pt; color: var(--ink-soft); }
 .ps-yt b { color: var(--navy); }
 .ps-seal { flex: none; }
-.ps-seal svg { display: block; width: 27mm; height: 27mm; }
+.ps-seal svg { display: block; width: 14mm; height: 14mm; }
 
 @media print {
   @page { size: A4; margin: 12mm 11mm 10mm; }
@@ -1663,11 +1664,13 @@ const MODERN = [
       <footer class="ps-sign">
         <div class="ps-sign-left">
           <span class="ps-issued">태준선생 작명 재능기부 · 발행일 ${today}</span>
-          <span class="ps-signature">태준선생</span>
+          <div class="ps-sign-row">
+            <span class="ps-signature">태준선생</span>
+            <div class="ps-seal">${SEAL_SVG}</div>
+          </div>
           <span class="ps-url">https://pkh70837083.github.io/baby-naming/</span>
           <span class="ps-yt">다음 무료 앱 소식 — 유튜브 <b>‘태준 선생’</b> 구독 · youtube.com/@taejun7499</span>
         </div>
-        <div class="ps-seal">${SEAL_SVG}</div>
       </footer>
     </div>`;
   }
