@@ -1028,8 +1028,7 @@ const MODERN = [
     if (code < 0 || code > 11171) return null;
     return CHOSUNG[Math.floor(code / 588)];
   }
-  function getEl(ch) {
-    const cho = getCho(ch);
+  function choEl(cho) {
     if (!cho) return null;
     if ("ㄱㄲㅋ".indexOf(cho) >= 0) return "木";
     if ("ㄴㄷㄸㄹㅌ".indexOf(cho) >= 0) return "火";
@@ -1037,6 +1036,9 @@ const MODERN = [
     if ("ㅅㅆㅈㅉㅊ".indexOf(cho) >= 0) return "金";
     if ("ㅁㅂㅃㅍ".indexOf(cho) >= 0) return "水";
     return null;
+  }
+  function getEl(ch) {
+    return choEl(getCho(ch));
   }
   function readingOf(h, isFirst) {
     const e = h.e;
@@ -1377,7 +1379,7 @@ const MODERN = [
     const strokes = Array.from(new Set(DB_LIST.map(h => h.s))).sort((a, b) => a - b);
     strokeSel.innerHTML = `<option value="">획수 전체</option>` + strokes.map(n => `<option value="${n}">${n}획</option>`).join("");
     const chos = CHOSUNG.filter(c => DB_LIST.some(h => getCho(h.e[0]) === c));
-    choSel.innerHTML = `<option value="">초성 전체</option>` + chos.map(c => `<option value="${c}">${c} (${EL_SHORT[getEl(c)] || ""})</option>`).join("");
+    choSel.innerHTML = `<option value="">초성 전체</option>` + chos.map(c => `<option value="${c}">${c} (${EL_SHORT[choEl(c)] || ""})</option>`).join("");
   }
   function renderGrid(slot) {
     const q = document.getElementById(slot === "mid" ? "searchMid" : "searchEnd").value.trim().toLowerCase();
