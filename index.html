@@ -1,0 +1,1689 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>태준선생 작명 재능기부 — 무료 아기 작명 · 위인 이름 추천 · 81수리 4격 풀이 · A4 작명서</title>
+<meta name="description" content="예비 부모를 위한 무료 아기 작명. 역사·현대 위인 이름 추천, 81수리 원·형·이·정 4격과 음양·발음오행 풀이, 직접 조합기, A4 작명서 PDF 저장까지 로그인 없이 무료로. 입력한 내용은 브라우저에만 저장됩니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="태준선생 작명 재능기부 — 무료 아기 작명">
+<meta property="og:description" content="위인 이름 추천 · 81수리 4격 풀이 · 직접 조합기 · A4 작명서 PDF 저장. 로그인 없음, 개인정보 전송 0건.">
+<meta property="og:url" content="https://pkh70837083.github.io/baby-naming/">
+<meta name="theme-color" content="#1B2B45">
+<style>
+:root {
+  --paper: #F5EFE0;
+  --paper-2: #FBF7EC;
+  --card: #FFFDF8;
+  --fill: #F3ECDB;
+  --line: #E3D8BE;
+  --line-strong: #D2C29C;
+  --ink: #1D1C1A;
+  --ink-soft: #45413A;
+  --quiet: #6B6457;
+  --faint: #938A78;
+  --navy: #1B2B45;
+  --navy-2: #2A4062;
+  --gold: #A67B27;
+  --gold-bg: rgba(166, 123, 39, .13);
+  --seal: #B83227;
+  --seal-bg: rgba(184, 50, 39, .07);
+  --good: #17683B;
+  --good-bg: rgba(23, 104, 59, .11);
+  --mid: #9A5B06;
+  --mid-bg: rgba(154, 91, 6, .13);
+  --warn: #A62A21;
+  --warn-bg: rgba(166, 42, 33, .10);
+  --wood: #2D7A4D;
+  --fire: #C2410C;
+  --earth: #9A6B0B;
+  --metal: #475569;
+  --water: #1D4ED8;
+  --serif: "Hahmlet", "Noto Serif KR", "Noto Serif CJK KR", "Nanum Myeongjo", "Batang", "바탕", AppleMyungjo, Georgia, serif;
+  --sans: Pretendard, "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans CJK KR", "Malgun Gothic", "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-variant-numeric: tabular-nums;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-tap-highlight-color: transparent;
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(rgba(120, 90, 40, .05) 1px, transparent 1px),
+    radial-gradient(rgba(120, 90, 40, .035) 1px, transparent 1px);
+  background-size: 22px 22px, 36px 36px;
+  background-position: 0 0, 11px 13px;
+}
+button, select, input { font: inherit; }
+button { color: inherit; }
+a { color: var(--navy); }
+
+.app { max-width: 760px; margin: 0 auto; padding: 14px 14px calc(40px + env(safe-area-inset-bottom)); display: grid; gap: 14px; }
+
+/* ---------- 상단 상호 링크 ---------- */
+.topbar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 2px 4px; font-size: 12px; color: var(--quiet); }
+.topbar .tb-label { font-weight: 700; color: var(--gold); letter-spacing: .04em; }
+.topbar a { color: var(--quiet); text-decoration: none; padding: 6px 8px; border-radius: 999px; background: rgba(255,253,248,.7); border: 1px solid var(--line); min-height: 32px; display: inline-flex; align-items: center; }
+.topbar a:hover { color: var(--navy); border-color: var(--line-strong); }
+
+/* ---------- 헤더 ---------- */
+.hero { text-align: center; padding: 22px 18px 20px; background: linear-gradient(180deg, #FFFDF8 0%, #FAF4E4 100%); }
+.hero .seal-wrap { display: flex; justify-content: center; margin-bottom: 10px; }
+.hero .seal-wrap svg { width: 62px; height: 62px; display: block; filter: drop-shadow(0 2px 3px rgba(184, 50, 39, .18)); }
+.hero h1 { margin: 0; font-family: var(--serif); font-size: 29px; font-weight: 800; letter-spacing: -.01em; color: var(--navy); }
+.hero .sub { margin: 8px auto 0; max-width: 30em; font-size: 14px; line-height: 1.6; color: var(--quiet); }
+.hero .hero-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 12px; }
+.hero .hero-chips span { font-size: 12px; font-weight: 700; color: var(--navy); background: var(--gold-bg); border: 1px solid rgba(166,123,39,.28); padding: 4px 10px; border-radius: 999px; }
+
+.privacy-note {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 10px;
+  margin: 0; padding: 9px 12px; font-size: 12.5px; line-height: 1.5; color: var(--quiet);
+  background: rgba(255,253,248,.82); border: 1px dashed var(--line-strong); border-radius: 12px; text-align: center;
+}
+.btn-mini { border: 1px solid var(--line-strong); background: var(--card); border-radius: 999px; padding: 5px 11px; font-size: 12px; font-weight: 700; color: var(--warn); cursor: pointer; min-height: 34px; }
+.btn-mini:active { transform: scale(.97); }
+
+/* ---------- 카드·스텝 ---------- */
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 18px 16px; min-width: 0; box-shadow: 0 6px 18px rgba(70, 55, 20, .05); }
+.step-head { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.step-no { flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--navy); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 14px; }
+.step-head h2 { margin: 0; font-size: 17px; font-weight: 800; line-height: 1.35; color: var(--ink); }
+.step-head h2 small { display: block; font-size: 12px; font-weight: 600; color: var(--faint); margin-top: 1px; }
+
+.field { display: grid; gap: 6px; }
+label { font-size: 13px; font-weight: 700; color: var(--quiet); }
+select, input[type="text"], input[type="number"], input[type="search"] {
+  width: 100%; min-height: 46px; padding: 9px 12px; border-radius: 12px; border: 1px solid var(--line-strong);
+  background: var(--paper-2); color: var(--ink); font-size: 16px;
+}
+select:focus, input:focus { outline: 2px solid var(--gold); outline-offset: 0; }
+.custom-surname { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-top: 8px; }
+.hidden { display: none !important; }
+
+.sinfo { display: flex; align-items: center; gap: 12px; margin-top: 12px; padding: 12px; border-radius: 14px; background: var(--fill); border: 1px solid var(--line); }
+.sinfo-char { flex: none; width: 64px; height: 64px; border-radius: 12px; background: var(--card); border: 1.5px solid var(--line-strong); display: grid; place-items: center; line-height: 1; }
+.sinfo-char b { font-family: var(--serif); font-size: 30px; color: var(--navy); }
+.sinfo-char span { font-size: 12px; color: var(--quiet); margin-top: 2px; }
+.sinfo-grid { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; min-width: 0; }
+.sinfo-grid > div { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 7px 8px; text-align: center; }
+.sinfo-grid em { display: block; font-style: normal; font-size: 11px; color: var(--faint); font-weight: 700; }
+.sinfo-grid strong { display: block; font-size: 14px; margin-top: 2px; color: var(--ink); }
+
+.hint { font-size: 12px; color: var(--faint); line-height: 1.55; margin: 8px 0 0; }
+.hint b { color: var(--quiet); }
+
+/* ---------- 칩 필터 ---------- */
+.filters { display: grid; gap: 8px; }
+.chip-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { border: 1px solid var(--line-strong); background: var(--paper-2); border-radius: 999px; padding: 7px 13px; font-size: 13px; font-weight: 700; color: var(--quiet); cursor: pointer; min-height: 38px; }
+.chip.active { background: var(--navy); border-color: var(--navy); color: #fff; }
+.chip:active { transform: scale(.97); }
+
+/* ---------- 추천 카드 ---------- */
+.rec-list { display: grid; gap: 10px; margin-top: 12px; }
+.rec { border: 1px solid var(--line); border-radius: 16px; padding: 12px 12px 10px; background: var(--paper-2); display: grid; gap: 8px; }
+.rec.is-in { border-color: rgba(23,104,59,.45); background: #F8FBF4; }
+.rec-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.rec-name { font-family: var(--serif); font-size: 22px; font-weight: 800; color: var(--navy); letter-spacing: .02em; line-height: 1.15; }
+.rec-name .hj { font-size: 14px; color: var(--quiet); margin-left: 8px; letter-spacing: .14em; font-weight: 600; }
+.rec-meta { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 4px; font-size: 11.5px; }
+.tag { padding: 2px 8px; border-radius: 999px; font-weight: 700; background: var(--gold-bg); color: var(--gold); }
+.tag.sex { background: var(--fill); color: var(--quiet); }
+.tag.src-modern { background: rgba(27,43,69,.08); color: var(--navy); }
+.score-ring { flex: none; width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; text-align: center; line-height: 1.05; border: 2.5px solid currentColor; }
+.score-ring b { font-size: 19px; font-weight: 800; }
+.score-ring small { display: block; font-size: 9.5px; font-weight: 700; }
+.score-ring.g { color: var(--good); background: var(--good-bg); }
+.score-ring.m { color: var(--mid); background: var(--mid-bg); }
+.score-ring.w { color: var(--warn); background: var(--warn-bg); }
+
+.suri-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; }
+.suri { border-radius: 9px; padding: 5px 3px; text-align: center; background: var(--card); border: 1px solid var(--line); }
+.suri em { display: block; font-style: normal; font-size: 10.5px; color: var(--faint); font-weight: 700; }
+.suri b { font-size: 15px; font-weight: 800; }
+.suri span { font-size: 10.5px; font-weight: 800; margin-left: 2px; }
+.suri.g b, .suri.g span { color: var(--good); }
+.suri.m b, .suri.m span { color: var(--mid); }
+.suri.w b, .suri.w span { color: var(--warn); }
+
+.flow { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; font-size: 12px; }
+.flow .el { font-weight: 800; padding: 2px 7px; border-radius: 7px; background: var(--card); border: 1px solid var(--line); }
+.flow .el small { font-weight: 700; font-size: 10.5px; margin-left: 2px; }
+.el-木 { color: var(--wood); } .el-火 { color: var(--fire); } .el-土 { color: var(--earth); } .el-金 { color: var(--metal); } .el-水 { color: var(--water); }
+.flow .rel { font-size: 11px; font-weight: 800; padding: 2px 6px; border-radius: 999px; }
+.rel.ss { color: var(--good); background: var(--good-bg); }
+.rel.bh { color: var(--mid); background: var(--mid-bg); }
+.rel.sg { color: var(--warn); background: var(--warn-bg); }
+.flow .yy { margin-left: auto; font-weight: 700; color: var(--quiet); }
+
+.rec-note { margin: 0; font-size: 12.5px; line-height: 1.55; color: var(--ink-soft); }
+.rec-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.grade { font-size: 12px; font-weight: 800; }
+.grade.g { color: var(--good); } .grade.m { color: var(--mid); } .grade.w { color: var(--warn); }
+.btn-add { border: 1px solid var(--navy); background: var(--card); color: var(--navy); font-size: 13px; font-weight: 800; border-radius: 10px; padding: 8px 13px; cursor: pointer; min-height: 40px; }
+.btn-add:active { transform: scale(.97); }
+.btn-add.added { background: var(--navy); color: #fff; }
+
+.btn-primary { width: 100%; min-height: 50px; border: 0; border-radius: 14px; background: var(--navy); color: #fff; font-size: 15.5px; font-weight: 800; cursor: pointer; }
+.btn-primary:active { transform: scale(.985); }
+.btn-outline { width: 100%; min-height: 46px; border: 1px solid var(--line-strong); border-radius: 14px; background: var(--paper-2); color: var(--navy); font-size: 14px; font-weight: 800; cursor: pointer; }
+.btn-outline:active { transform: scale(.985); }
+.btn-ghost { width: 100%; min-height: 44px; margin-top: 10px; border: 1px dashed var(--line-strong); border-radius: 12px; background: transparent; color: var(--navy); font-size: 13.5px; font-weight: 800; cursor: pointer; }
+.btn-ghost.disabled { opacity: .45; }
+
+/* ---------- 직접 조합기 ---------- */
+.picker-grid { display: grid; gap: 12px; margin-top: 12px; }
+@media (min-width: 640px) { .picker-grid { grid-template-columns: 1fr 1fr; } }
+.picker { border: 1px solid var(--line); border-radius: 14px; background: var(--paper-2); padding: 11px; min-width: 0; }
+.picker h3 { margin: 0 0 8px; font-size: 14px; font-weight: 800; display: flex; align-items: center; gap: 6px; }
+.picker h3 .picked { font-family: var(--serif); font-size: 17px; color: var(--navy); min-height: 1.2em; }
+.mini-filters { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; margin-top: 6px; }
+.mini-filters select { min-height: 38px; padding: 6px 6px; font-size: 13px; border-radius: 9px; }
+.hanja-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(62px, 1fr)); gap: 5px; margin-top: 8px; max-height: 240px; overflow-y: auto; padding: 2px; border-top: 1px solid var(--line); }
+.hchip { border: 1px solid var(--line); background: var(--card); border-radius: 10px; padding: 5px 2px 4px; cursor: pointer; text-align: center; line-height: 1.15; min-height: 58px; }
+.hchip b { display: block; font-family: var(--serif); font-size: 20px; font-weight: 800; color: var(--navy); }
+.hchip span { display: block; font-size: 11px; color: var(--quiet); font-weight: 700; }
+.hchip i { display: block; font-style: normal; font-size: 10px; color: var(--faint); }
+.hchip.sel { border-color: var(--seal); background: var(--seal-bg); box-shadow: inset 0 0 0 1px var(--seal); }
+.hchip.sel b { color: var(--seal); }
+.grid-empty { grid-column: 1 / -1; padding: 18px 6px; text-align: center; font-size: 12.5px; color: var(--faint); }
+
+.combo-result { margin-top: 14px; }
+.combo-card { border: 1.5px solid var(--line-strong); border-radius: 16px; padding: 14px; background: linear-gradient(180deg, #FFFDF8, #F8F1DE); display: grid; gap: 9px; }
+.combo-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.combo-name { font-family: var(--serif); font-size: 26px; font-weight: 800; color: var(--navy); letter-spacing: .02em; }
+.combo-hanja { font-family: var(--serif); font-size: 16px; color: var(--quiet); letter-spacing: .16em; }
+.combo-mean { font-size: 12.5px; color: var(--ink-soft); line-height: 1.55; margin: 0; }
+.combo-empty { padding: 18px; text-align: center; border: 1px dashed var(--line-strong); border-radius: 14px; color: var(--faint); font-size: 13px; }
+
+/* ---------- 후보 비교 ---------- */
+.cand-empty { padding: 18px 10px; text-align: center; border: 1px dashed var(--line-strong); border-radius: 14px; color: var(--faint); font-size: 13px; line-height: 1.6; }
+.cmp-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-top: 4px; }
+table.cmp { width: 100%; min-width: 610px; border-collapse: collapse; font-size: 12.5px; }
+table.cmp th, table.cmp td { padding: 8px 6px; border-bottom: 1px solid var(--line); text-align: center; white-space: nowrap; }
+table.cmp th { font-size: 11.5px; color: var(--faint); font-weight: 800; background: var(--fill); }
+table.cmp th:first-child { border-radius: 10px 0 0 10px; }
+table.cmp th:last-child { border-radius: 0 10px 10px 0; }
+table.cmp td.nm { text-align: left; font-family: var(--serif); font-size: 16px; font-weight: 800; color: var(--navy); }
+table.cmp td.nm small { display: block; font-family: var(--sans); font-size: 11px; color: var(--quiet); font-weight: 600; letter-spacing: .06em; }
+table.cmp td.sc { font-weight: 800; font-size: 15px; }
+table.cmp td .v { font-weight: 800; }
+table.cmp td.g .v { color: var(--good); } table.cmp td.m .v { color: var(--mid); } table.cmp td.w .v { color: var(--warn); }
+.btn-del { border: 0; background: transparent; color: var(--faint); cursor: pointer; font-size: 16px; padding: 4px 8px; min-height: 36px; }
+.btn-del:hover { color: var(--warn); }
+.legend { font-size: 11.5px; color: var(--faint); margin: 6px 2px 0; }
+.cand-notes { margin: 10px 0 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.cand-notes li { font-size: 12px; line-height: 1.5; color: var(--ink-soft); background: var(--fill); border-radius: 10px; padding: 7px 10px; }
+.cand-notes li b { color: var(--navy); font-family: var(--serif); }
+.actions { display: grid; gap: 8px; margin-top: 14px; }
+
+/* ---------- 하단 링크·푸터 ---------- */
+.audiobook-cta {
+  display: flex; align-items: center; gap: 12px; width: 100%; padding: 15px 16px; border-radius: 16px;
+  border: 1px solid #FFB3AD; background: linear-gradient(135deg, #FF3B3B 0%, #E01A22 55%, #A50E16 100%);
+  color: #fff; text-decoration: none; box-shadow: 0 10px 26px rgba(224, 26, 34, .32), inset 0 1px 0 rgba(255,255,255,.25);
+}
+.audiobook-cta:active { transform: scale(.985); }
+.audiobook-cta .ab-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.audiobook-cta .ab-title { font-size: 1.05rem; font-weight: 800; line-height: 1.3; }
+.audiobook-cta .ab-sub { font-size: .8rem; font-weight: 600; color: rgba(255,255,255,.92); }
+.audiobook-cta .ab-play { flex: none; width: 40px; height: 40px; border-radius: 50%; background: #fff; color: #D3161D; display: grid; place-items: center; font-size: .85rem; }
+
+.links-card h2 { margin: 0 0 10px; font-size: 15px; font-weight: 800; color: var(--gold); letter-spacing: .04em; }
+.link-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+@media (max-width: 480px) { .link-grid { grid-template-columns: 1fr; } }
+.link-card { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper-2); text-decoration: none; color: inherit; min-height: 52px; }
+.link-card:hover { border-color: var(--line-strong); }
+.link-card .ic { font-size: 20px; }
+.link-card b { display: block; font-size: 13.5px; color: var(--navy); }
+.link-card span { font-size: 11.5px; color: var(--quiet); }
+
+/* ---------- 유튜브 구독 안내 ---------- */
+.yt-sub { display: grid; gap: 11px; justify-items: center; text-align: center; padding: 18px 16px 17px; border-radius: 20px; border: 1px solid var(--line-strong); background: linear-gradient(180deg, #FFFDF8 0%, #F6EEDB 100%); box-shadow: 0 6px 18px rgba(70, 55, 20, .05); }
+.yt-sub .yt-lead { margin: 0; font-size: 14px; line-height: 1.7; color: var(--ink-soft); max-width: 32em; }
+.yt-sub .yt-lead b { color: var(--navy); font-weight: 800; }
+.yt-sub .yt-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 12px 18px; border-radius: 14px; background: var(--navy); color: #F1DC9F; border: 1.5px solid var(--gold-2); font-size: 14.5px; font-weight: 800; text-decoration: none; box-shadow: 0 6px 16px rgba(27, 43, 69, .18); letter-spacing: -.01em; }
+.yt-sub .yt-btn span { color: #E8C06A; font-size: 12px; }
+.yt-sub .yt-btn:hover { color: #fff; border-color: var(--gold-2); }
+.yt-sub .yt-btn:active { transform: scale(.985); }
+.yt-sub .yt-btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+.foot-brand { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 4px; padding: 14px 16px; border-top: 2px solid var(--navy); border-bottom: 1px solid var(--line); }
+.foot-brand .fb-left { display: grid; gap: 2px; }
+.foot-brand .fb-issue { font-size: 11.5px; color: var(--quiet); }
+.foot-brand .fb-name { font-family: var(--serif); font-size: 21px; font-weight: 800; letter-spacing: .16em; color: var(--navy); }
+.foot-brand .fb-url { font-size: 11px; color: var(--faint); }
+.foot-brand .fb-seal svg { width: 54px; height: 54px; display: block; }
+.disclaimer { font-size: 12px; color: var(--faint); line-height: 1.6; padding: 0 4px; margin: 0; }
+
+/* ---------- 토스트 ---------- */
+.toast { position: fixed; left: 50%; bottom: calc(22px + env(safe-area-inset-bottom)); transform: translate(-50%, 16px); background: var(--navy); color: #fff; font-size: 13.5px; font-weight: 700; padding: 11px 16px; border-radius: 999px; box-shadow: 0 10px 22px rgba(0,0,0,.2); opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; z-index: 50; max-width: calc(100vw - 32px); text-align: center; }
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+/* =========================================================
+   A4 작명서 (인쇄 전용)
+   ========================================================= */
+#printSheet { display: none; }
+
+.ps { color: #1d1c1a; font-family: "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; font-size: 10.5pt; line-height: 1.5; }
+.ps-head { position: relative; text-align: center; padding-bottom: 9px; margin-bottom: 12px; border-bottom: 2.5px solid var(--navy); }
+.ps-label { font-size: 8pt; font-weight: 700; letter-spacing: .34em; color: var(--gold); }
+.ps-head h1 { margin: 3px 0 0; font-family: var(--serif); font-size: 25pt; font-weight: 800; letter-spacing: .06em; color: var(--navy); }
+.ps-head h2 { margin: 1px 0 8px; font-family: var(--serif); font-size: 13pt; font-weight: 600; letter-spacing: .14em; color: var(--navy); }
+.ps-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 14px; padding-top: 6px; border-top: 1px solid var(--line-strong); font-size: 9pt; color: var(--ink-soft); }
+.ps-meta b { color: var(--navy); }
+
+.ps-cand { break-inside: avoid; page-break-inside: avoid; border: 1px solid var(--line-strong); border-radius: 7px; padding: 9px 11px 8px; margin-bottom: 9px; background: #FFFDF8; }
+.ps-cand-head { display: flex; align-items: baseline; gap: 8px; padding-bottom: 5px; margin-bottom: 6px; border-bottom: 1px solid var(--line); }
+.ps-no { font-size: 8.5pt; font-weight: 800; color: #fff; background: var(--navy); padding: 1px 8px; border-radius: 999px; letter-spacing: .04em; }
+.ps-name { font-family: var(--serif); font-size: 17pt; font-weight: 800; letter-spacing: .05em; color: var(--navy); }
+.ps-hanja { font-family: var(--serif); font-size: 11.5pt; color: var(--ink-soft); letter-spacing: .16em; }
+.ps-score { margin-left: auto; font-size: 9.5pt; font-weight: 800; color: var(--navy); }
+.ps-suri-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; margin: 5px 0 6px; }
+.ps-suri { border: 1px solid var(--line); border-radius: 6px; padding: 4px 3px 3px; text-align: center; background: #fff; }
+.ps-suri .lbl { display: block; font-size: 7.5pt; font-weight: 700; color: var(--quiet); }
+.ps-suri .num { font-size: 12.5pt; font-weight: 800; }
+.ps-suri .gr { font-size: 7.5pt; font-weight: 800; margin-left: 2px; }
+.ps-suri.g .num, .ps-suri.g .gr { color: var(--good); }
+.ps-suri.m .num, .ps-suri.m .gr { color: var(--mid); }
+.ps-suri.w .num, .ps-suri.w .gr { color: var(--warn); }
+.ps-line { margin: 2px 0; font-size: 9pt; line-height: 1.55; color: var(--ink-soft); }
+.ps-line b { color: var(--navy); margin-right: 2px; }
+
+.ps-disclaimer { margin-top: 10px; padding-top: 6px; border-top: 1px dotted var(--line-strong); font-size: 7.8pt; line-height: 1.55; color: var(--quiet); }
+
+.ps-sign { break-inside: avoid; page-break-inside: avoid; display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-top: 12px; padding-top: 10px; border-top: 2.5px solid var(--navy); }
+.ps-sign-left { display: grid; gap: 2px; }
+.ps-issued { font-size: 8.5pt; color: var(--quiet); letter-spacing: .02em; }
+.ps-signature { font-family: var(--serif); font-size: 22pt; font-weight: 800; letter-spacing: .2em; color: var(--navy); line-height: 1.2; }
+.ps-url { font-size: 8pt; color: var(--faint); }
+.ps-yt { font-size: 8pt; color: var(--ink-soft); }
+.ps-yt b { color: var(--navy); }
+.ps-seal { flex: none; }
+.ps-seal svg { display: block; width: 27mm; height: 27mm; }
+
+@media print {
+  @page { size: A4; margin: 12mm 11mm 10mm; }
+  html, body { background: #fff !important; background-image: none !important; }
+  body { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  body * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  .app, .toast { display: none !important; }
+  #printSheet { display: block !important; }
+  .ps-cand, .ps-sign { break-inside: avoid; page-break-inside: avoid; }
+}
+
+</style>
+</head>
+<body>
+<div class="app" id="app">
+  <nav class="topbar" aria-label="함께 보면 좋은 무료 웹앱">
+    <span class="tb-label">무료 웹앱</span>
+    <a href="https://pkh70837083.github.io/naming/" target="_blank" rel="noopener">✍️ 태준선생 성명학</a>
+    <a href="https://pkh70837083.github.io/fortune/" target="_blank" rel="noopener">🔮 2027 신년운세</a>
+    <a href="https://pkh70837083.github.io/gift/" target="_blank" rel="noopener">🎁 연말연시 선물함</a>
+    <a href="https://pkh70837083.github.io/fuel/" target="_blank" rel="noopener">⛽ 4km 최저가 주유·충전</a>
+    <a href="https://pkh70837083.github.io/food/" target="_blank" rel="noopener">🍽️ 주변 맛집</a>
+  </nav>
+
+  <header class="hero card">
+    <div class="seal-wrap js-seal" aria-hidden="true"></div>
+    <h1>태준선생 작명 재능기부</h1>
+    <p class="sub">예비 부모를 위한 무료 아기 작명 · 위인 이름 추천 · 81수리 4격 풀이 · A4 작명서 PDF 저장</p>
+    <div class="hero-chips" aria-hidden="true">
+      <span>로그인 없음</span>
+      <span>서버 전송 0건</span>
+      <span>유지비 0원</span>
+      <span>모바일·PC 무료</span>
+    </div>
+  </header>
+
+  <p class="privacy-note">
+    <span>🔒 입력하신 이름과 후보 기록은 브라우저에만 저장되며 외부로 전송되지 않습니다.</span>
+    <button type="button" id="clearBtn" class="btn-mini">기록 지우기</button>
+  </p>
+
+  <!-- 1단계 — 성씨 -->
+  <section class="card" id="step1" aria-labelledby="step1Title">
+    <div class="step-head">
+      <span class="step-no">1</span>
+      <h2 id="step1Title">성씨 선택 <small>원획수·음양·발음오행 자동 세팅</small></h2>
+    </div>
+    <div class="field">
+      <label for="surnameSelect">성씨 (한글 · 67개 성씨)</label>
+      <select id="surnameSelect"></select>
+    </div>
+    <div id="customSurname" class="custom-surname hidden">
+      <input type="text" id="customHangul" maxlength="1" placeholder="성 한글 (예: 박)" autocomplete="off" aria-label="성씨 한글">
+      <input type="text" id="customHanja" maxlength="1" placeholder="한자 (예: 朴)" autocomplete="off" aria-label="성씨 한자">
+      <input type="number" id="customStrokes" min="1" max="40" placeholder="원획수 (예: 6)" inputmode="numeric" aria-label="성씨 원획수">
+    </div>
+    <div id="surnameInfo" class="sinfo" aria-live="polite"></div>
+    <p class="hint">성씨 한자와 원획수(강희자전 기준)는 전통 성명학 관례에 따라 자동으로 채워집니다. 본관마다 다른 한자를 쓰면 ‘직접 입력’에서 바꿀 수 있습니다.</p>
+  </section>
+
+  <!-- 2단계 — 인물 이름 추천 -->
+  <section class="card" id="step2" aria-labelledby="step2Title">
+    <div class="step-head">
+      <span class="step-no">2</span>
+      <h2 id="step2Title">역사·현대 인물 이름 맞춤 추천 <small>81수리 4격·음양·발음오행을 합산해 길한 순서로</small></h2>
+    </div>
+    <div class="filters">
+      <div class="chip-row" id="genderFilter" role="group" aria-label="성별 필터">
+        <button type="button" class="chip active" data-g="전체">전체</button>
+        <button type="button" class="chip" data-g="남">남아</button>
+        <button type="button" class="chip" data-g="여">여아</button>
+        <button type="button" class="chip" data-g="중">중성</button>
+      </div>
+      <div class="chip-row" id="sourceFilter" role="group" aria-label="이름 출처 필터">
+        <button type="button" class="chip active" data-src="전체">전체</button>
+        <button type="button" class="chip" data-src="인물">존경받는 인물 이름</button>
+        <button type="button" class="chip" data-src="감각">요즘 감각 인기 조합</button>
+      </div>
+    </div>
+    <div id="recList" class="rec-list"></div>
+    <button type="button" id="moreRecBtn" class="btn-ghost">더 보기</button>
+    <p class="hint" id="recCount"></p>
+    <p class="hint">※ 존경받는 학자·발명가·독립운동가·예술가·과학자·기업인의 이름과 요즘 감각의 인명용 조합을 <b>선택하신 성씨에 맞춰 점수를 다시 계산</b>한 추천입니다. 정치·사회적으로 논란이 있는 인물은 넣지 않았습니다.</p>
+  </section>
+
+  <!-- 3단계 — 직접 조합기 -->
+  <section class="card" id="step3" aria-labelledby="step3Title">
+    <div class="step-head">
+      <span class="step-no">3</span>
+      <h2 id="step3Title">직접 조합기 <small>가운데 글자·끝 글자를 하나씩 맞춰 보기 (인명용 한자 389자)</small></h2>
+    </div>
+    <div class="picker-grid">
+      <div class="picker" data-slot="mid">
+        <h3>가운데 글자 <span class="picked" id="pickedMid"></span></h3>
+        <input type="search" class="search" id="searchMid" placeholder="음·뜻 검색 (예: 준, 슬기)" autocomplete="off" aria-label="가운데 글자 검색">
+        <div class="mini-filters">
+          <select class="f-elem" id="elemMid" aria-label="가운데 글자 오행">
+            <option value="">오행 전체</option><option value="木">木</option><option value="火">火</option><option value="土">土</option><option value="金">金</option><option value="水">水</option>
+          </select>
+          <select class="f-stroke" id="strokeMid" aria-label="가운데 글자 획수"><option value="">획수 전체</option></select>
+          <select class="f-cho" id="choMid" aria-label="가운데 글자 초성"><option value="">초성 전체</option></select>
+        </div>
+        <div class="hanja-grid" id="gridMid"></div>
+      </div>
+      <div class="picker" data-slot="end">
+        <h3>끝 글자 <span class="picked" id="pickedEnd"></span></h3>
+        <input type="search" class="search" id="searchEnd" placeholder="음·뜻 검색 (예: 준, 슬기)" autocomplete="off" aria-label="끝 글자 검색">
+        <div class="mini-filters">
+          <select class="f-elem" id="elemEnd" aria-label="끝 글자 오행">
+            <option value="">오행 전체</option><option value="木">木</option><option value="火">火</option><option value="土">土</option><option value="金">金</option><option value="水">水</option>
+          </select>
+          <select class="f-stroke" id="strokeEnd" aria-label="끝 글자 획수"><option value="">획수 전체</option></select>
+          <select class="f-cho" id="choEnd" aria-label="끝 글자 초성"><option value="">초성 전체</option></select>
+        </div>
+        <div class="hanja-grid" id="gridEnd"></div>
+      </div>
+    </div>
+    <div id="comboResult" class="combo-result" aria-live="polite"></div>
+  </section>
+
+  <!-- 4단계 — 후보 비교 · 출력 -->
+  <section class="card" id="step4" aria-labelledby="step4Title">
+    <div class="step-head">
+      <span class="step-no">4</span>
+      <h2 id="step4Title">후보 비교 · A4 작명서 저장 <small>마음에 드는 이름을 최대 5개까지 담아 비교</small></h2>
+    </div>
+    <div id="candArea"></div>
+    <div class="actions">
+      <button type="button" id="printBtn" class="btn-primary">🖨 A4 작명서 PDF 저장 / 인쇄</button>
+      <button type="button" id="mailBtn" class="btn-outline">✉ 이메일로 보내기 (메일 앱 열기)</button>
+      <button type="button" id="copyBtn" class="btn-outline">📋 카톡 공유 문구 복사</button>
+    </div>
+    <p class="hint">PDF 저장: 인쇄 창에서 대상을 ‘PDF로 저장’으로 고르세요. 작명서 맨 아래에 <b>태준선생</b> 서명과 주홍 사각 직인이 찍힙니다. 어떤 내용도 서버로 전송하지 않습니다.</p>
+  </section>
+
+  <a class="audiobook-cta" href="https://www.youtube.com/playlist?list=PLMxLajcopkeo" target="_blank" rel="noopener" aria-label="태준선생 유튜브 무료 오디오북 듣기 — 매일 아침 7시, 출퇴근길 10분 무료 듣기">
+    <span class="ab-text">
+      <span class="ab-title">🎧 태준선생 유튜브 무료 오디오북 듣기</span>
+      <span class="ab-sub">매일 아침 7시 · 출퇴근길 10분 무료 듣기</span>
+    </span>
+    <span class="ab-play" aria-hidden="true">▶</span>
+  </a>
+
+  <section class="card links-card">
+    <h2>함께 보면 좋은 무료 웹앱</h2>
+    <div class="link-grid">
+      <a class="link-card" href="https://pkh70837083.github.io/naming/" target="_blank" rel="noopener"><span class="ic">✍️</span><span><b>태준선생 성명학</b><span>내 이름 발음오행·81수리 4격 풀이</span></span></a>
+      <a class="link-card" href="https://pkh70837083.github.io/fortune/" target="_blank" rel="noopener"><span class="ic">🔮</span><span><b>태준선생 2027 신년운세</b><span>토정비결·타로·기문·별자리</span></span></a>
+      <a class="link-card" href="https://pkh70837083.github.io/gift/" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>태준선생 연말연시 선물함</b><span>무료 앱 4종과 연말 체크리스트</span></span></a>
+      <a class="link-card" href="https://pkh70837083.github.io/fuel/" target="_blank" rel="noopener"><span class="ic">⛽</span><span><b>4km 최저가 주유·충전</b><span>내 위치 반경 4km 최저가</span></span></a>
+      <a class="link-card" href="https://pkh70837083.github.io/food/" target="_blank" rel="noopener"><span class="ic">🍽️</span><span><b>태준선생 주변 맛집</b><span>국내·해외 인기 맛집</span></span></a>
+      <a class="link-card" href="https://kmong.com/@태준선생" target="_blank" rel="noopener"><span class="ic">📚</span><span><b>크몽 전자책</b><span>태준선생의 실무·인생 시리즈</span></span></a>
+    </div>
+  </section>
+
+  <section class="yt-sub" aria-label="유튜브 태준 선생 구독 안내">
+    <p class="yt-lead">다음엔 또 어떤 무료 앱이 나올까 궁금하시다면 — 유튜브 <b>‘태준 선생’</b>을 구독해 주세요.<br>새로운 무료 도구와 생활에 보탬 되는 지혜를 가장 먼저 만나 보실 수 있게 가까이서 챙겨 드리겠습니다.</p>
+    <a class="yt-btn" href="https://www.youtube.com/@taejun7499" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> 유튜브 ‘태준 선생’ 구독하러 가기 →</a>
+  </section>
+
+  <footer class="foot-brand">
+    <div class="fb-left">
+      <span class="fb-issue">태준선생 작명 재능기부 · 무료 재능기부 작명 앱</span>
+      <span class="fb-name">태준선생</span>
+      <span class="fb-url">https://pkh70837083.github.io/baby-naming/</span>
+    </div>
+    <div class="fb-seal js-seal" aria-hidden="true"></div>
+  </footer>
+
+  <p class="disclaimer">
+    본 무료 앱은 전통 성명학(81수리 원획법·음양·발음오행)을 참고용으로 정리한 재능기부 서비스입니다. 최종 결정은 가족과 함께 뜻과 부르기 좋은 어감을 기준으로 정하세요. 한자의 원획수는 강희자전 원획법을 따랐으며 쓰는 본관·자전에 따라 다를 수 있습니다.
+  </p>
+</div>
+
+<div id="printSheet" aria-hidden="true"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script>
+// ===== 《태준선생 작명 재능기부》 데이터 =====
+// 성씨: [한글, 한자, 원획수]
+const SURNAMES = [
+  ["김","金",8],["이","李",7],["박","朴",6],["최","崔",11],["정","鄭",19],["강","姜",9],["조","趙",14],["윤","尹",4],["장","張",11],["임","林",8],
+  ["한","韓",17],["오","吳",7],["서","徐",10],["신","申",5],["권","權",22],["황","黃",12],["안","安",6],["송","宋",7],["전","全",6],["홍","洪",10],
+  ["유","柳",9],["고","高",10],["문","文",4],["양","梁",11],["손","孫",10],["배","裵",14],["백","白",5],["허","許",11],["노","盧",16],["남","南",9],
+  ["심","沈",8],["하","河",9],["주","朱",6],["구","具",8],["곽","郭",15],["성","成",7],["차","車",7],["우","禹",9],["진","陳",16],["민","閔",12],
+  ["류","柳",9],["나","羅",20],["채","蔡",17],["원","元",4],["천","千",3],["방","方",4],["공","孔",4],["현","玄",5],["함","咸",9],["변","卞",4],
+  ["소","蘇",22],["기","奇",8],["연","延",7],["명","明",8],["왕","王",4],["반","潘",15],["석","石",5],["선","宣",9],["설","薛",19],["추","秋",9],
+  ["탁","卓",8],["표","表",8],["용","龍",16],["도","都",16],["사","史",5],["여","呂",7],["편","片",4]
+];
+
+// 인명용 한자: [한자, 음, 뜻, 원획수(강희자전·원획법), 자원오행, 성별감각(남/여/중)]
+const HANJA_ROWS = [
+  ["家","가","집",10,"木","중"],
+  ["嘉","가","아름다울·기릴",14,"木","중"],
+  ["江","강","강물",7,"水","중"],
+  ["康","강","편안할",11,"木","중"],
+  ["俊","준","준걸",9,"火","남"],
+  ["東","동","동녘",8,"木","남"],
+  ["大","대","큰",3,"火","중"],
+  ["德","덕","덕",15,"火","중"],
+  ["道","도","길",16,"火","중"],
+  ["多","다","많을",6,"火","여"],
+  ["得","득","얻을",11,"火","중"],
+  ["茂","무","우거질",11,"木","중"],
+  ["年","년","해",6,"火","중"],
+  ["再","재","두 번",6,"土","중"],
+  ["孝","효","효도",7,"木","중"],
+  ["成","성","이룰",7,"火","중"],
+  ["佐","좌","도울",7,"金","남"],
+  ["次","차","버금",6,"水","중"],
+  ["殷","은","성대함",10,"土","중"],
+  ["陸","육","뭍",16,"土","중"],
+  ["郞","랑","사내",14,"火","중"],
+  ["綺","기","비단",14,"木","여"],
+  ["彭","팽","성(성씨)·클",12,"水","중"],
+  ["鏞","용","큰 종",19,"金","남"],
+  ["剛","강","굳셀",10,"金","남"],
+  ["姜","강","성(성씨)",9,"木","중"],
+  ["健","건","굳셀",11,"木","남"],
+  ["建","건","세울",9,"木","남"],
+  ["傑","걸","뛰어날",12,"木","남"],
+  ["潔","결","깨끗할",16,"水","여"],
+  ["慶","경","경사",15,"木","중"],
+  ["敬","경","공경할",13,"木","중"],
+  ["景","경","볕·경사",12,"火","중"],
+  ["京","경","서울",8,"火","중"],
+  ["經","경","지날·다스릴",13,"木","중"],
+  ["皐","고","언덕",11,"土","중"],
+  ["高","고","성(성씨)·높을",10,"火","중"],
+  ["恭","공","공손할",10,"木","중"],
+  ["孔","공","성(성씨)·구멍",4,"木","중"],
+  ["寬","관","너그러울",15,"木","중"],
+  ["光","광","빛",6,"火","중"],
+  ["郭","곽","성(성씨)",15,"土","중"],
+  ["國","국","나라",11,"土","남"],
+  ["圭","규","홀(옥)",6,"金","남"],
+  ["奎","규","별",9,"火","중"],
+  ["根","근","뿌리",10,"木","남"],
+  ["基","기","터",11,"土","중"],
+  ["紀","기","벼리",9,"木","중"],
+  ["奇","기","기이할",8,"木","남"],
+  ["起","기","일어날",10,"木","남"],
+  ["琪","기","아름다운 옥",13,"金","여"],
+  ["吉","길","길할",6,"木","중"],
+  ["金","금","쇠·성(성씨)",8,"金","중"],
+  ["錦","금","비단",16,"金","중"],
+  ["娜","나","아리따울",10,"火","여"],
+  ["羅","라","벌일·성(성씨)",20,"火","중"],
+  ["暖","난","따뜻할",13,"火","여"],
+  ["蘭","난","난초",23,"木","여"],
+  ["南","남","성(성씨)·남녘",9,"火","중"],
+  ["楠","남","녹나무",13,"木","남"],
+  ["朗","낭","밝을",11,"火","남"],
+  ["來","래","올",8,"木","중"],
+  ["盧","로","성(성씨)",16,"水","중"],
+  ["良","량","어질",7,"火","중"],
+  ["亮","량","밝을",9,"火","남"],
+  ["麗","려","고울",19,"火","여"],
+  ["廉","렴","청렴할",13,"木","중"],
+  ["烈","렬","세찰",10,"火","남"],
+  ["蓮","련","연꽃",17,"木","여"],
+  ["延","연","늘일·성(성씨)",7,"水","중"],
+  ["永","영","길",5,"水","중"],
+  ["映","영","비칠",9,"火","여"],
+  ["榮","영","영화",14,"木","중"],
+  ["靈","령","신령",24,"水","중"],
+  ["令","령","하여금",5,"火","중"],
+  ["綠","록","푸를",14,"木","중"],
+  ["路","로","길",13,"火","중"],
+  ["龍","룡","용",16,"水","남"],
+  ["琳","림","아름다운 옥",13,"金","여"],
+  ["林","림","수풀·성(성씨)",8,"木","중"],
+  ["立","립","설",5,"土","중"],
+  ["臨","임","임할",17,"土","중"],
+  ["利","리","이로울",7,"金","중"],
+  ["俐","리","영리할",9,"火","여"],
+  ["潾","린","맑은 물",16,"水","여"],
+  ["馬","마","말",10,"火","중"],
+  ["萬","만","일만",15,"木","중"],
+  ["梅","매","매화",11,"木","여"],
+  ["孟","맹","맏",8,"水","남"],
+  ["妙","묘","묘할",7,"木","여"],
+  ["木","목","나무",4,"木","중"],
+  ["沐","목","씻을",8,"水","중"],
+  ["穆","목","화목할",16,"木","중"],
+  ["夢","몽","꿈",14,"木","여"],
+  ["望","망","바랄",11,"水","중"],
+  ["默","묵","잠잠할",16,"水","중"],
+  ["懋","무","힘쓸·클",17,"火","남"],
+  ["武","무","굳셀",8,"金","남"],
+  ["文","문","글월",4,"水","중"],
+  ["問","문","물을",11,"火","중"],
+  ["美","미","아름다울",9,"水","여"],
+  ["民","민","백성",5,"水","중"],
+  ["敏","민","민첩할",11,"水","중"],
+  ["珉","민","옥돌",10,"金","중"],
+  ["旻","민","하늘",8,"火","중"],
+  ["玟","민","옥돌",9,"金","중"],
+  ["閔","민","성(성씨)",12,"火","중"],
+  ["明","명","밝을",8,"火","중"],
+  ["銘","명","새길",14,"金","남"],
+  ["命","명","목숨",8,"水","중"],
+  ["朴","박","성(성씨)",6,"木","중"],
+  ["潘","반","성(성씨)",15,"水","중"],
+  ["芳","방","향기",10,"木","여"],
+  ["邦","방","나라",11,"土","남"],
+  ["方","방","모·방향·성(성씨)",4,"水","중"],
+  ["裵","배","성(성씨)",14,"木","중"],
+  ["培","배","북돋울",11,"土","중"],
+  ["白","백","성(성씨)·흰",5,"水","중"],
+  ["凡","범","무릇",3,"水","중"],
+  ["範","범","법",15,"木","남"],
+  ["秉","병","잡을",8,"木","남"],
+  ["炳","병","밝을",9,"火","남"],
+  ["丙","병","남녘",5,"火","남"],
+  ["保","보","지킬",9,"金","중"],
+  ["寶","보","보배",20,"金","중"],
+  ["甫","보","클",7,"水","남"],
+  ["福","복","복",14,"木","중"],
+  ["本","본","근본",5,"木","중"],
+  ["峰","봉","봉우리",10,"土","남"],
+  ["奉","봉","받들",8,"木","중"],
+  ["富","부","부유할",12,"土","중"],
+  ["芬","분","향기",10,"木","여"],
+  ["彬","빈","빛날",11,"木","남"],
+  ["斌","빈","빛날",12,"火","남"],
+  ["賓","빈","손",14,"金","남"],
+  ["斐","비","아름다울",12,"木","여"],
+  ["弼","필","도울",12,"金","남"],
+  ["史","사","역사·성(성씨)",5,"水","중"],
+  ["思","사","생각",9,"金","중"],
+  ["師","사","스승",10,"金","중"],
+  ["三","삼","석",3,"土","중"],
+  ["相","상","볼",9,"木","중"],
+  ["尙","상","오히려·숭상할",8,"金","중"],
+  ["常","상","항상",11,"金","중"],
+  ["祥","상","상서",11,"木","중"],
+  ["瑞","서","상서",14,"金","중"],
+  ["徐","서","성(성씨)",10,"水","중"],
+  ["序","서","차례",7,"木","중"],
+  ["書","서","글",10,"木","중"],
+  ["仙","선","신선",5,"金","중"],
+  ["宣","선","베풀·성(성씨)",9,"金","중"],
+  ["善","선","착할",12,"金","중"],
+  ["先","선","먼저",6,"金","중"],
+  ["鮮","선","고울",17,"水","여"],
+  ["雪","설","눈",11,"水","여"],
+  ["薛","설","성(성씨)",19,"木","중"],
+  ["燮","섭","불꽃·다스릴",17,"火","남"],
+  ["石","석","돌·성(성씨)",5,"土","중"],
+  ["碩","석","클",14,"土","남"],
+  ["錫","석","주석",16,"金","남"],
+  ["昭","소","밝을",9,"火","여"],
+  ["素","소","본디",10,"金","여"],
+  ["沼","소","못",9,"水","여"],
+  ["蘇","소","성(성씨)",22,"木","중"],
+  ["松","송","소나무",8,"木","중"],
+  ["宋","송","성(성씨)",7,"木","중"],
+  ["壽","수","목숨·오래",14,"火","중"],
+  ["秀","수","빼어날",7,"木","중"],
+  ["洙","수","물가",10,"水","중"],
+  ["淑","숙","맑을",12,"水","여"],
+  ["純","순","순할",10,"木","여"],
+  ["順","순","순할",12,"金","중"],
+  ["醇","순","맑은 술",15,"金","중"],
+  ["舜","순","성군 순임금",12,"火","남"],
+  ["崇","숭","높을",11,"土","남"],
+  ["瑟","슬","큰 거문고",13,"金","여"],
+  ["習","습","익힐",11,"金","중"],
+  ["承","승","이을",8,"木","중"],
+  ["昇","승","오를",8,"火","남"],
+  ["勝","승","이길",12,"火","남"],
+  ["始","시","비로소",8,"金","중"],
+  ["時","시","때",10,"火","중"],
+  ["詩","시","시",13,"金","여"],
+  ["示","시","보일",5,"木","중"],
+  ["植","식","심을",12,"木","중"],
+  ["信","신","믿을",9,"火","중"],
+  ["新","신","새",13,"金","중"],
+  ["申","신","펼·성(성씨)",5,"金","중"],
+  ["晨","신","새벽",11,"火","중"],
+  ["臣","신","신하",6,"金","중"],
+  ["實","실","열매",14,"木","중"],
+  ["心","심","마음",4,"火","중"],
+  ["深","심","깊을",12,"水","중"],
+  ["沈","심","성(성씨)",8,"水","중"],
+  ["娥","아","예쁠",10,"火","여"],
+  ["雅","아","우아할",12,"木","여"],
+  ["安","안","편안",6,"土","중"],
+  ["晏","안","화창할",10,"火","중"],
+  ["岸","안","언덕",8,"土","남"],
+  ["愛","애","사랑",13,"火","여"],
+  ["約","약","맺을",9,"木","중"],
+  ["若","약","같을·이럴",11,"木","중"],
+  ["陽","양","볕",17,"火","중"],
+  ["洋","양","바다",10,"水","중"],
+  ["梁","양","성(성씨)·들보",11,"木","중"],
+  ["魚","어","물고기",11,"水","중"],
+  ["彥","언","선비",9,"木","남"],
+  ["女","여","계집",3,"水","여"],
+  ["呂","여","성(성씨)",7,"水","중"],
+  ["淵","연","못·깊을",12,"水","중"],
+  ["娟","연","예쁠",10,"火","여"],
+  ["英","영","꽃부리",11,"木","여"],
+  ["睿","예","슬기",14,"火","중"],
+  ["禮","례","예도",18,"木","중"],
+  ["藝","예","재주",21,"木","여"],
+  ["玉","옥","구슬",5,"金","여"],
+  ["完","완","완전할",7,"土","중"],
+  ["琬","완","옥",13,"金","여"],
+  ["王","왕","임금·성(성씨)",4,"土","중"],
+  ["曜","요","빛날",18,"火","중"],
+  ["容","용","담을·얼굴",10,"土","중"],
+  ["佑","우","도울",7,"木","중"],
+  ["祐","우","복·도울",10,"木","중"],
+  ["宇","우","집·하늘",6,"土","중"],
+  ["禹","우","성(성씨)",9,"土","중"],
+  ["郁","욱","향기·성(성씨)",13,"木","중"],
+  ["煜","욱","빛날",13,"火","남"],
+  ["雲","운","구름",12,"水","중"],
+  ["元","원","으뜸·성(성씨)",4,"木","남"],
+  ["媛","원","아름다운 여인",12,"火","여"],
+  ["源","원","근원",14,"水","중"],
+  ["遠","원","멀",17,"土","중"],
+  ["月","월","달",4,"水","여"],
+  ["侑","유","권할·도울",8,"木","중"],
+  ["裕","유","넉넉할",13,"金","중"],
+  ["柳","유","성(성씨)·버들",9,"木","중"],
+  ["允","윤","진실로",4,"土","중"],
+  ["尹","윤","성(성씨)",4,"土","중"],
+  ["潤","윤","윤택할",16,"水","중"],
+  ["銀","은","은",14,"金","중"],
+  ["恩","은","은혜",10,"土","여"],
+  ["義","의","옳을",13,"木","남"],
+  ["怡","이","기쁠",9,"火","여"],
+  ["李","이","성(성씨)·오얏",7,"木","중"],
+  ["仁","인","어질",4,"金","중"],
+  ["一","일","한",1,"土","중"],
+  ["子","자","아들",3,"水","중"],
+  ["慈","자","사랑",13,"水","여"],
+  ["作","작","지을",7,"金","중"],
+  ["章","장","글",11,"火","남"],
+  ["長","장","길",8,"火","중"],
+  ["張","장","성(성씨)",11,"火","중"],
+  ["才","재","재주",4,"金","남"],
+  ["在","재","있을",6,"土","중"],
+  ["宰","재","재상",10,"木","중"],
+  ["梓","재","가래나무",11,"木","남"],
+  ["載","재","실을",13,"土","중"],
+  ["傳","전","전할",13,"火","중"],
+  ["全","전","성(성씨)",6,"土","중"],
+  ["地","지","땅",6,"土","중"],
+  ["廷","정","조정",7,"木","중"],
+  ["正","정","바를",5,"土","중"],
+  ["定","정","정할",8,"土","중"],
+  ["貞","정","곧을",9,"金","여"],
+  ["靜","정","고요할",16,"金","여"],
+  ["禎","정","상서",14,"木","중"],
+  ["晶","정","맑을",12,"火","중"],
+  ["精","정","정할",14,"木","중"],
+  ["淨","정","깨끗할",12,"水","중"],
+  ["情","정","뜻·정",12,"火","중"],
+  ["鄭","정","성(성씨)",19,"火","중"],
+  ["齊","제","가지런할",14,"金","중"],
+  ["濟","제","건널",18,"水","중"],
+  ["祖","조","조상",10,"木","중"],
+  ["趙","조","성(성씨)",14,"火","중"],
+  ["宗","종","마루·근본",8,"木","중"],
+  ["鐘","종","종",20,"金","남"],
+  ["周","주","두루",8,"金","중"],
+  ["柱","주","기둥",9,"木","남"],
+  ["珠","주","구슬",11,"金","여"],
+  ["朱","주","성(성씨)·붉을",6,"木","중"],
+  ["宙","주","집·하늘",8,"木","중"],
+  ["仲","중","가운데",6,"火","남"],
+  ["重","중","무거울",9,"土","중"],
+  ["中","중","가운데",4,"土","중"],
+  ["芝","지","지초",10,"木","여"],
+  ["知","지","알",8,"火","중"],
+  ["志","지","뜻",7,"火","중"],
+  ["智","지","지혜",12,"火","중"],
+  ["趾","지","발·터",11,"土","중"],
+  ["眞","진","참",10,"木","중"],
+  ["珍","진","보배",10,"金","여"],
+  ["振","진","떨칠",11,"木","남"],
+  ["津","진","나루",10,"水","중"],
+  ["辰","진","별",7,"土","중"],
+  ["進","진","나아갈",15,"火","남"],
+  ["鎭","진","진압할·누를",18,"金","남"],
+  ["陳","진","성(성씨)·베풀",16,"土","중"],
+  ["贊","찬","도울",19,"金","남"],
+  ["璨","찬","옥빛",18,"金","남"],
+  ["燦","찬","빛날",17,"火","남"],
+  ["倉","창","곳집",10,"金","남"],
+  ["昌","창","창성",8,"火","남"],
+  ["彰","창","드러날",14,"火","중"],
+  ["蒼","창","푸를",16,"木","남"],
+  ["彩","채","채색",11,"木","여"],
+  ["采","채","캘",8,"木","여"],
+  ["蔡","채","성(성씨)",17,"木","중"],
+  ["天","천","하늘",4,"火","남"],
+  ["千","천","일천·성(성씨)",3,"金","중"],
+  ["川","천","내",3,"水","중"],
+  ["哲","철","밝을",10,"火","남"],
+  ["喆","철","밝을",12,"火","남"],
+  ["澈","철","맑을",16,"水","중"],
+  ["晴","청","갤",12,"火","여"],
+  ["淸","청","맑을",12,"水","여"],
+  ["青","청","푸를",8,"木","중"],
+  ["初","초","처음",7,"金","중"],
+  ["草","초","풀",12,"木","중"],
+  ["秋","추","가을·성(성씨)",9,"金","중"],
+  ["春","춘","봄",9,"木","중"],
+  ["忠","충","충성",8,"火","남"],
+  ["治","치","다스릴",9,"水","중"],
+  ["致","치","이룰",10,"火","중"],
+  ["親","친","친할",16,"木","중"],
+  ["泰","태","클",9,"水","중"],
+  ["太","태","클",4,"水","중"],
+  ["澤","택","못",17,"水","중"],
+  ["卓","탁","높을·성(성씨)",8,"火","남"],
+  ["表","표","겉·성(성씨)",8,"木","중"],
+  ["通","통","통할",14,"火","중"],
+  ["平","평","평평할",5,"水","중"],
+  ["風","풍","바람",9,"水","중"],
+  ["品","품","물건",9,"水","중"],
+  ["必","필","반드시",5,"水","중"],
+  ["河","하","물·성(성씨)",9,"水","중"],
+  ["夏","하","여름",10,"火","여"],
+  ["荷","하","연꽃",13,"木","여"],
+  ["鶴","학","학",21,"金","중"],
+  ["翰","한","날개·글",16,"木","중"],
+  ["漢","한","한수",15,"水","중"],
+  ["韓","한","성(성씨)·나라",17,"火","중"],
+  ["咸","함","성(성씨)·다할",9,"水","중"],
+  ["協","협","화할",8,"水","중"],
+  ["香","향","향기",9,"木","여"],
+  ["向","향","향할",6,"木","중"],
+  ["許","허","성(성씨)",11,"火","중"],
+  ["憲","헌","법",16,"水","중"],
+  ["炫","현","빛날",9,"火","남"],
+  ["玄","현","검을·성(성씨)",5,"水","중"],
+  ["現","현","나타날",12,"金","중"],
+  ["賢","현","어질",15,"金","중"],
+  ["顯","현","나타날",23,"火","남"],
+  ["鉉","현","솥귀",13,"金","남"],
+  ["亨","형","통할",7,"水","중"],
+  ["炯","형","빛날",9,"火","남"],
+  ["惠","혜","은혜",12,"火","여"],
+  ["慧","혜","슬기로울",15,"水","여"],
+  ["蕙","혜","향풀",18,"木","여"],
+  ["好","호","좋을",6,"火","여"],
+  ["昊","호","하늘",8,"火","남"],
+  ["浩","호","넓을",11,"水","남"],
+  ["皓","호","흴",12,"火","중"],
+  ["湖","호","호수",13,"水","중"],
+  ["豪","호","호걸",14,"水","남"],
+  ["洪","홍","넓을·성(성씨)",10,"水","중"],
+  ["弘","홍","넓을",5,"水","중"],
+  ["花","화","꽃",10,"木","여"],
+  ["和","화","화할",8,"木","중"],
+  ["化","화","될",4,"水","중"],
+  ["華","화","빛날",14,"木","여"],
+  ["煥","환","빛날",13,"火","남"],
+  ["歡","환","기쁠",22,"火","중"],
+  ["黃","황","성(성씨)·누를",12,"土","중"],
+  ["會","회","모일",13,"木","중"],
+  ["萱","훼","원추리",15,"木","여"],
+  ["輝","휘","빛날",15,"火","중"],
+  ["厚","후","두터울",9,"土","중"],
+  ["訓","훈","가르칠",10,"水","중"],
+  ["勳","훈","공",16,"火","남"],
+  ["薰","훈","향풀·감화",20,"木","중"],
+  ["興","흥","흥할",16,"木","중"],
+  ["欣","흔","기쁠",8,"木","중"],
+  ["熙","희","빛날",13,"火","중"],
+  ["喜","희","기쁠",12,"火","중"],
+  ["希","희","바랄",7,"水","중"],
+  ["姬","희","아가씨",9,"火","여"],
+  ["曦","희","햇빛",20,"火","중"],
+  ["赫","혁","빛날",14,"火","남"]
+];
+
+// 역사·현대 인물 이름 (성별: 남/여, 존경받는 학자·발명가·독립운동가·예술가·과학자·기업인 중심)
+const FIGURES = [
+  {h:["舜","臣"], w:"이순신", r:"조선 수군 장군 · 충무공", sex:"남", tr:"충의와 책임감", why:"난중일기를 남긴 충무공 이순신 장군의 이름에서 따왔습니다. 성군 순임금(舜)과 신하(臣)의 뜻으로 나라를 지킨 충절을 담았습니다."},
+  {h:["若","鏞"], w:"정약용", r:"조선 실학자 · 다산", sex:"남", tr:"실천하는 학문과 백성을 향한 마음", why:"수원 화성을 설계하고 목민심서를 남긴 다산 정약용의 이름에서 따왔습니다. 큰 종(鏞)을 울리듯 백성을 깨우치는 실천을 뜻합니다."},
+  {h:["英","實"], w:"장영실", r:"조선 과학자 · 발명가", sex:"남", tr:"탐구심과 발명 정신", why:"측우기와 해시계를 만든 조선 최고의 발명가 장영실의 이름에서 따왔습니다. 꽃부리(英)와 열매(實)처럼 재능을 결실로 맺는 삶을 기원합니다."},
+  {h:["昌","浩"], w:"안창호", r:"독립운동가 · 도산", sex:"남", tr:"희망과 교육", why:"민족교육과 독립운동에 평생을 바친 도산 안창호 선생의 이름에서 따왔습니다. 창성(昌)과 넓음(浩)으로 큰 꿈을 펼치길 바랍니다."},
+  {h:["東","柱"], w:"윤동주", r:"시인 · 독립운동가", sex:"남", tr:"정직과 순수", why:"‘하늘과 바람과 별과 시’의 시인 윤동주에서 따왔습니다. 동녘(東)과 기둥(柱)처럼 곧고 맑은 마음을 담았습니다."},
+  {h:["寬","順"], w:"유관순", r:"독립운동가", sex:"여", tr:"용기와 너그러움", why:"3·1운동의 얼을 지킨 유관순 열사의 이름에서 따왔습니다. 너그러움(寬)과 순수함(順)을 담았습니다."},
+  {h:["泰","俊"], w:"박태준", r:"포스코 창업 · 교육자", sex:"남", tr:"큰 뜻과 인재", why:"철강으로 나라를 일으키고 인재를 기른 박태준 선생의 이름에서 따왔습니다. 클(泰)과 빼어난 인재(俊)의 뜻입니다."},
+  {h:["周","永"], w:"정주영", r:"현대그룹 창업주", sex:"남", tr:"도전과 개척", why:"‘한 번 해 봅시다’로 기업을 일군 정주영 창업주의 이름에서 따왔습니다. 두루(周)와 길다움(永)의 뜻을 담았습니다."},
+  {h:["秉","喆"], w:"이병철", r:"삼성그룹 창업주", sex:"남", tr:"경영과 학문", why:"삼성을 일군 이병철 창업주의 이름에서 따왔습니다. 잡을(秉)과 밝음(喆)으로 뜻을 바로잡는 지혜를 기원합니다."},
+  {h:["萬","德"], w:"김만덕", r:"조선 여성 상인 · 나눔", sex:"여", tr:"나눔과 지혜", why:"큰 재산을 제주 백성에게 나눈 김만덕의 이름에서 따왔습니다. 일만(萬)과 덕(德)의 넉넉한 마음을 담았습니다."},
+  {h:["正","浩"], w:"김정호", r:"대동여지도 지리학자", sex:"남", tr:"정확과 집념", why:"대동여지도를 만든 김정호의 이름에서 따왔습니다. 바를(正)과 넓음(浩)으로 세상을 정확히 보는 눈을 기원합니다."},
+  {h:["定","煥"], w:"방정환", r:"어린이날 창시자 · 소파", sex:"남", tr:"동심과 밝음", why:"어린이날을 만든 소파 방정환의 이름에서 따왔습니다. 어린 마음을 환히 밝히는(煥) 뜻을 담았습니다."},
+  {h:["裕","貞"], w:"김유정", r:"소설가", sex:"남", tr:"풍요와 정다움", why:"‘동백꽃’의 소설가 김유정에서 따왔습니다. 넉넉함(裕)과 곧음(貞)의 순박한 정을 담았습니다."},
+  {h:["蕙","錫"], w:"나혜석", r:"화가 · 독립운동가", sex:"여", tr:"예술과 주관", why:"한국 최초의 근대 여성 화가 나혜석에서 따왔습니다. 향풀(蕙)과 주석(錫)처럼 맑고 단단한 예술혼을 기원합니다."},
+  {h:["載","弼"], w:"서재필", r:"독립신문 창간", sex:"남", tr:"개화와 언론", why:"독립신문을 창간한 서재필의 이름에서 따왔습니다. 실을(載)과 도울(弼)의 뜻으로 세상을 밝히는 사람을 기원합니다."},
+  {h:["奉","吉"], w:"윤봉길", r:"독립운동가", sex:"남", tr:"의열과 결단", why:"훙커우 공원 의거의 윤봉길 의사 이름에서 따왔습니다. 받들(奉)과 길함(吉)으로 나라 사랑을 담았습니다."},
+  {h:["奉","昌"], w:"이봉창", r:"독립운동가", sex:"남", tr:"결단과 충정", why:"도쿄 의거를 일으킨 이봉창 의사 이름에서 따왔습니다. 받들(奉)과 창성(昌)의 충정을 담았습니다."},
+  {h:["重","根"], w:"안중근", r:"독립운동가", sex:"남", tr:"평화와 의지", why:"‘동양평화론’을 남긴 안중근 의사의 이름에서 따왔습니다. 무거운(重) 책임과 뿌리(根)의 뜻을 담았습니다."},
+  {h:["成","龍"], w:"류성룡", r:"조선 재상 · 징비록", sex:"남", tr:"경륜과 성찰", why:"임진왜란을 이끈 류성룡의 이름에서 따왔습니다. 이를(成)과 용(龍)처럼 큰 그릇을 기원합니다."},
+  {h:["弘","道"], w:"김홍도", r:"조선 화가", sex:"남", tr:"재능과 넓음", why:"조선 후기 최고의 화가 김홍도의 이름에서 따왔습니다. 넓을(弘)과 길(道)의 뜻을 담았습니다."},
+  {h:["潤","福"], w:"신윤복", r:"조선 화가", sex:"남", tr:"섬세함과 풍류", why:"풍속화의 대가 신윤복의 이름에서 따왔습니다. 윤택(潤)과 복(福)의 풍요를 기원합니다."},
+  {h:["保","皐"], w:"장보고", r:"통일신라 해상왕", sex:"남", tr:"개척과 해상", why:"청해진을 세운 해상왕 장보고의 이름에서 따왔습니다. 지킬(保)과 언덕(皐)의 든든함을 담았습니다."},
+  {h:["趾","源"], w:"박지원", r:"조선 실학자 · 연암", sex:"남", tr:"문장과 실용", why:"‘열하일기’의 연암 박지원에서 따왔습니다. 발자취(趾)와 근원(源)의 뜻을 담았습니다."},
+  {h:["時","習"], w:"김시습", r:"조선 학자 · 매월당", sex:"남", tr:"배움과 실천", why:"‘금오신화’를 지은 김시습에서 따왔습니다. 때(時)에 익힘(習)을 거듭하라는 뜻입니다."},
+  {h:["再","祐"], w:"곽재우", r:"임진왜란 의병장", sex:"남", tr:"의기와 절개", why:"붉은 갑옷의 의병장 곽재우에서 따왔습니다. 다시(再) 도울(祐)의 의미를 담았습니다."},
+  {h:["三","問"], w:"성삼문", r:"사육신", sex:"남", tr:"충절과 기상", why:"사육신 성삼문의 이름에서 따왔습니다. 세 번(三) 묻듯 단단한 충절을 담았습니다."},
+  {h:["彭","年"], w:"박팽년", r:"사육신", sex:"남", tr:"절개와 학문", why:"사육신 박팽년의 이름에서 따왔습니다. 성대함(彭)과 해(年)의 뜻을 담았습니다."},
+  {h:["宗","瑞"], w:"김종서", r:"조선 장군", sex:"남", tr:"국방과 결단", why:"두만강을 개척한 김종서 장군의 이름에서 따왔습니다. 근본(宗)과 상서(瑞)의 뜻을 담았습니다."},
+  {h:["茂","宣"], w:"최무선", r:"고려 발명가 · 화약", sex:"남", tr:"발명과 국방", why:"화약과 화통을 만든 최무선의 이름에서 따왔습니다. 우거질(茂)과 베풀(宣)의 뜻을 담았습니다."},
+  {h:["大","容"], w:"홍대용", r:"조선 실학자 · 천문학", sex:"남", tr:"열린 생각과 과학", why:"지전설을 주장한 홍대용의 이름에서 따왔습니다. 큰(大) 얼굴(容)의 넓은 생각을 담았습니다."},
+  {h:["德","懋"], w:"이덕무", r:"조선 실학자", sex:"남", tr:"독서와 실천", why:"‘청장관’의 이덕무에서 따왔습니다. 덕(德)과 힘쓸(懋)의 진중함을 담았습니다."},
+  {h:["齊","家"], w:"박제가", r:"조선 실학자", sex:"남", tr:"실용과 개혁", why:"‘북학의’의 박제가에서 따왔습니다. 집안을 가지런히(齊家) 다스리는 뜻을 담았습니다."},
+  {h:["得","恭"], w:"유득공", r:"조선 실학자", sex:"남", tr:"기록과 문학", why:"‘발해고’의 유득공에서 따왔습니다. 얻을(得)과 공손함(恭)의 뜻을 담았습니다."},
+  {h:["漢","綺"], w:"최한기", r:"조선 실학자", sex:"남", tr:"기학과 통찰", why:"‘기학’의 최한기에서 따왔습니다. 한수(漢)와 비단(綺)처럼 빛나는 지혜를 담았습니다."},
+  {h:["一","韓"], w:"유일한", r:"유한양행 창업 · 기업인", sex:"남", tr:"인본과 나눔", why:"유한양행을 세우고 사회에 환원한 유일한의 이름에서 따왔습니다. 하나(一)와 나라(韓)의 뜻을 담았습니다."},
+  {h:["陸","史"], w:"이육사", r:"시인 · 독립운동가", sex:"남", tr:"절개와 시정", why:"‘광야’의 시인 이육사에서 따왔습니다. 뭍(陸)과 역사(史)의 뜻을 담았습니다."},
+  {h:["龍","雲"], w:"한용운", r:"시인 · 독립운동가 · 만해", sex:"남", tr:"자유와 깨달음", why:"‘님의 침묵’의 만해 한용운에서 따왔습니다. 용(龍)과 구름(雲)의 호방함을 담았습니다."},
+  {h:["素","月"], w:"김소월", r:"시인", sex:"남", tr:"서정과 소박", why:"‘진달래꽃’의 김소월에서 따왔습니다. 본디(素)와 달(月)의 맑음을 담았습니다."},
+  {h:["景","利"], w:"박경리", r:"소설가 · 토지", sex:"여", tr:"대하와 통찰", why:"대하소설 ‘토지’의 박경리 선생에서 따왔습니다. 볕(景)과 이로움(利)의 뜻을 담았습니다."},
+  {h:["致","遠"], w:"최치원", r:"통일신라 학자", sex:"남", tr:"학문과 문장", why:"‘계원필경’의 최치원에서 따왔습니다. 이룰(致)과 먼(遠) 뜻을 담았습니다."},
+  {h:["輝","昭"], w:"이휘소", r:"물리학자", sex:"남", tr:"과학과 이론", why:"이론물리학자 이휘소에서 따왔습니다. 빛날(輝)과 밝음(昭)의 뜻을 담았습니다."},
+  {h:["泰","圭"], w:"이태규", r:"화학자", sex:"남", tr:"연구와 기초과학", why:"화학자 이태규에서 따왔습니다. 클(泰)과 홀(圭)의 단단함을 담았습니다."},
+  {h:["長","春"], w:"우장춘", r:"육종학자", sex:"남", tr:"종자와 풍요", why:"육종학자 우장춘에서 따왔습니다. 길(長)과 봄(春)의 풍요를 기원합니다."},
+  {h:["宙","明"], w:"석주명", r:"나비학자", sex:"남", tr:"관찰과 분류", why:"나비학자 석주명에서 따왔습니다. 우주(宙)와 밝음(明)의 넓은 시선을 담았습니다."},
+  {h:["仲","燮"], w:"이중섭", r:"화가", sex:"남", tr:"열정과 순수", why:"‘황소’의 화가 이중섭에서 따왔습니다. 버금(仲)과 불꽃(燮)의 열정을 담았습니다."},
+  {h:["煥","基"], w:"김환기", r:"화가", sex:"남", tr:"추상과 울림", why:"‘점화’의 화가 김환기에서 따왔습니다. 빛날(煥)과 터(基)의 뜻을 담았습니다."},
+  {h:["壽","根"], w:"박수근", r:"화가", sex:"남", tr:"소박과 인내", why:"서민의 삶을 그린 박수근에서 따왔습니다. 오래(壽)와 뿌리(根)의 든든함을 담았습니다."},
+  {h:["采","浩"], w:"신채호", r:"역사학자 · 독립운동가", sex:"남", tr:"자주와 정신", why:"‘조선상고사’의 신채호에서 따왔습니다. 캘(采)과 넓을(浩)의 뜻을 담았습니다."},
+  {h:["會","英"], w:"이회영", r:"독립운동가", sex:"남", tr:"결단과 희생", why:"우당 이회영과 독립운동가 6형제에서 따왔습니다. 모일(會)과 꽃부리(英)의 뜻을 담았습니다."},
+  {h:["佐","鎭"], w:"김좌진", r:"독립운동가 · 장군", sex:"남", tr:"청산리와 기상", why:"청산리 전투의 김좌진 장군에서 따왔습니다. 도울(佐)과 누를(鎭)의 뜻을 담았습니다."},
+  {h:["範","道"], w:"홍범도", r:"독립운동가", sex:"남", tr:"의병과 담대함", why:"봉오동 전투의 홍범도 장군에서 따왔습니다. 법(範)과 길(道)의 뜻을 담았습니다."},
+  {h:["志","淵"], w:"장지연", r:"언론인 · 황성신문", sex:"남", tr:"필론과 애국", why:"‘시일야방성대곡’의 장지연에서 따왔습니다. 뜻(志)과 못(淵)의 깊이를 담았습니다."},
+  {h:["殷","植"], w:"박은식", r:"역사학자 · 독립운동가", sex:"남", tr:"역사와 독립", why:"‘한국통사’의 박은식에서 따왔습니다. 성대함(殷)과 심을(植)의 뜻을 담았습니다."},
+  {h:["昇","薰"], w:"이승훈", r:"오산학교 · 독립운동", sex:"남", tr:"교육과 헌신", why:"오산학교를 세운 남강 이승훈에서 따왔습니다. 오를(昇)과 향풀(薰)의 감화를 담았습니다."},
+  {h:["孝","石"], w:"이효석", r:"소설가 · 메밀꽃", sex:"남", tr:"서정과 낭만", why:"‘메밀꽃 필 무렵’의 이효석에서 따왔습니다. 효(孝)와 돌(石)의 단단함을 담았습니다."},
+  {h:["永","郞"], w:"김영랑", r:"시인", sex:"남", tr:"영롱함과 서정", why:"영랑 김윤식 시인의 이름에서 따왔습니다. 길(永)과 사내(郞)의 뜻을 담았습니다."},
+  {h:["天","命"], w:"노천명", r:"시인", sex:"여", tr:"소명과 서정", why:"‘사슴’의 시인 노천명에서 따왔습니다. 하늘(天)과 목숨(命)의 뜻을 담았습니다."},
+  {h:["時","經"], w:"주시경", r:"한글학자", sex:"남", tr:"한글과 체계", why:"한글을 체계화한 주시경에서 따왔습니다. 때(時)와 벼리(經)의 뜻을 담았습니다."},
+  {h:["鉉","培"], w:"최현배", r:"한글학자", sex:"남", tr:"우리말과 교육", why:"‘우리말본’의 외솔 최현배에서 따왔습니다. 솥귀(鉉)와 북돋움(培)의 뜻을 담았습니다."},
+  {h:["濟","馬"], w:"이제마", r:"동의학 · 사상의학", sex:"남", tr:"의술과 균형", why:"사상의학을 세운 이제마에서 따왔습니다. 건널(濟)과 말(馬)의 기상을 담았습니다."},
+  {h:["次","貞"], w:"박차정", r:"독립운동가", sex:"여", tr:"의열과 희생", why:"의열단 박차정 열사의 이름에서 따왔습니다. 버금(次)과 곧음(貞)을 담았습니다."},
+  {h:["泰","榮"], w:"이태영", r:"여성 변호사 · 인권", sex:"여", tr:"정의와 용기", why:"한국 최초의 여성 변호사 이태영에서 따왔습니다. 클(泰)과 영화(榮)의 뜻을 담았습니다."},
+  {h:["容","信"], w:"최용신", r:"농촌 계몽운동가", sex:"여", tr:"섬김과 실천", why:"샤갈골의 최용신 선생에서 따왔습니다. 담을(容)과 믿음(信)의 뜻을 담았습니다."},
+  {h:["基","玉"], w:"권기옥", r:"독립운동가 · 여성 비행사", sex:"여", tr:"하늘과 개척", why:"한국 최초의 여성 비행사 권기옥에서 따왔습니다. 터(基)와 구슬(玉)의 뜻을 담았습니다."}
+];
+
+// 현대 감각의 인기 인명 조합 (성별: 남/여/중)
+const MODERN = [
+  {h:["瑞","俊"], sex:"남"}, {h:["道","潤"], sex:"남"}, {h:["時","祐"], sex:"남"}, {h:["睿","俊"], sex:"남"},
+  {h:["河","俊"], sex:"남"}, {h:["恩","祐"], sex:"남"}, {h:["智","浩"], sex:"남"}, {h:["俊","祐"], sex:"남"},
+  {h:["怡","安"], sex:"중"}, {h:["潤","祐"], sex:"남"}, {h:["裕","俊"], sex:"남"}, {h:["時","安"], sex:"남"},
+  {h:["睿","成"], sex:"남"}, {h:["道","賢"], sex:"남"}, {h:["敏","俊"], sex:"남"}, {h:["健","祐"], sex:"남"},
+  {h:["祐","鎭"], sex:"남"}, {h:["賢","祐"], sex:"남"}, {h:["宣","祐"], sex:"남"}, {h:["載","源"], sex:"남"},
+  {h:["泰","潤"], sex:"남"}, {h:["成","敏"], sex:"남"}, {h:["智","勳"], sex:"남"}, {h:["承","賢"], sex:"남"},
+  {h:["淵","祐"], sex:"남"}, {h:["智","安"], sex:"중"},
+  {h:["夏","恩"], sex:"여"}, {h:["瑞","雅"], sex:"여"}, {h:["智","雅"], sex:"여"}, {h:["河","潤"], sex:"여"},
+  {h:["瑞","潤"], sex:"여"}, {h:["雅","琳"], sex:"여"}, {h:["秀","雅"], sex:"여"}, {h:["河","琳"], sex:"여"},
+  {h:["多","恩"], sex:"여"}, {h:["睿","恩"], sex:"여"}, {h:["彩","媛"], sex:"여"}, {h:["裕","娜"], sex:"여"},
+  {h:["智","潤"], sex:"여"}, {h:["雅","潤"], sex:"여"}, {h:["瑞","鎭"], sex:"여"}, {h:["嘉","恩"], sex:"여"},
+  {h:["娜","恩"], sex:"여"}, {h:["素","怡"], sex:"여"}, {h:["睿","琳"], sex:"여"}, {h:["詩","恩"], sex:"여"},
+  {h:["恩","瑞"], sex:"중"}, {h:["時","潤"], sex:"중"}
+];
+
+(function () {
+  "use strict";
+
+  // ---------- 데이터 준비 ----------
+  const HANJA = {};
+  HANJA_ROWS.forEach(r => { HANJA[r[0]] = { c: r[0], e: r[1], m: r[2], s: +r[3], o: r[4], g: r[5] }; });
+  const DB_LIST = HANJA_ROWS.map(r => HANJA[r[0]]);
+
+  const SEAL_SVG =
+    '<svg viewBox="0 0 100 100" role="img" aria-label="태준선생 직인" xmlns="http://www.w3.org/2000/svg">' +
+    '<rect x="2.5" y="2.5" width="95" height="95" rx="8" fill="#fff" stroke="#B83227" stroke-width="5"/>' +
+    '<rect x="9" y="9" width="82" height="82" rx="2" fill="none" stroke="#B83227" stroke-width="1.4"/>' +
+    '<line x1="50" y1="9" x2="50" y2="91" stroke="#B83227" stroke-width="1" opacity=".55"/>' +
+    '<line x1="9" y1="50" x2="91" y2="50" stroke="#B83227" stroke-width="1" opacity=".55"/>' +
+    '<g font-family="\'Hahmlet\',\'Noto Serif KR\',\'Nanum Myeongjo\',\'Batang\',\'바탕\',serif" font-weight="800" font-size="31" fill="#B83227" text-anchor="middle">' +
+    '<text x="29.5" y="42">태</text><text x="70.5" y="42">준</text>' +
+    '<text x="29.5" y="83">선</text><text x="70.5" y="83">생</text>' +
+    "</g></svg>";
+
+  const CHOSUNG = ["ㄱ","ㄲ","ㄴ","ㄷ","ㄸ","ㄹ","ㅁ","ㅂ","ㅃ","ㅅ","ㅆ","ㅇ","ㅈ","ㅉ","ㅊ","ㅋ","ㅌ","ㅍ","ㅎ"];
+  const EL_SHORT = { 木: "목", 火: "화", 土: "토", 金: "금", 水: "수" };
+  const EL_LONG = { 木: "木(목)", 火: "火(화)", 土: "土(토)", 金: "金(금)", 水: "水(수)" };
+  const SANGSAENG = { 木: "火", 火: "土", 土: "金", 金: "水", 水: "木" };
+  const SANGGUK = { 木: "土", 土: "水", 水: "火", 火: "金", 金: "木" };
+  // 이름 첫 글자에 쓰일 때의 두음(ㄹ→ㅇ)
+  const DUEUM = { 룡: "용", 려: "여", 례: "예", 료: "요", 류: "유", 리: "이", 련: "연", 렴: "염", 렬: "열", 령: "영", 림: "임", 린: "인", 립: "입" };
+
+  const GOOD_NUMS = new Set([1,3,5,6,7,8,11,13,15,16,17,18,21,23,24,25,29,31,32,33,35,37,38,39,41,45,47,48,52,57,61,63,65,67,68,81]);
+  const MID_NUMS = new Set([26,27,30,36,40,42,43,50,51,53,55,58,71,73,75,77,78]);
+  const SURI_HINTS = {
+    1: "시작·독립·기반이 뚜렷한 수", 3: "발전·총명·기회가 따르는 수", 5: "복록·균형·신뢰를 쌓는 수",
+    6: "안정·지원·덕망을 얻는 수", 7: "결단·돌파·집중력이 강한 수", 8: "인내·성실·뒷심이 단단한 수",
+    11: "성장·부활·기틀이 잡히는 수", 13: "재능·인기·지혜가 드러나는 수", 15: "복덕·조화·주변 덕이 많은 수",
+    16: "귀인·신망·성취가 따르는 수", 17: "의지·주관·목표 달성의 수", 18: "실행·발전·자수성가형 수",
+    21: "통솔·자립·리더십이 강한 수", 23: "기세·확장·존재감이 뚜렷한 수", 24: "재물·실속·풍요로 이어지는 수",
+    25: "지혜·기획·내실이 강한 수", 29: "추진·성공·판이 커지는 수", 31: "조화·신뢰·롱런하는 수",
+    32: "행운·타이밍·조력이 따르는 수", 33: "열정·영향력·큰 성취의 수", 35: "온화·안정·평안한 수",
+    37: "성실·명예·인정을 받는 수", 38: "기술·전문성·연구형 수", 39: "권위·확대·장기 성취의 수",
+    41: "덕망·실력·안정적 성취의 수", 45: "순풍·발전·기회가 열리는 수", 47: "개화·도움·결실이 좋은 수",
+    48: "참모·지혜·실속의 수", 52: "선견·재능·성취가 따르는 수", 57: "고비 뒤 크게 펴는 수",
+    61: "명예·풍요·안정의 수", 63: "신망·확장·조화의 수", 65: "원만·장수·안정의 수",
+    67: "소통·도약·결실의 수", 68: "치밀·집중·전문 성취의 수", 81: "완성과 새 출발의 수"
+  };
+
+  // ---------- 기초 함수 ----------
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  }
+  function getCho(ch) {
+    if (!ch) return null;
+    const code = ch.charCodeAt(0) - 0xAC00;
+    if (code < 0 || code > 11171) return null;
+    return CHOSUNG[Math.floor(code / 588)];
+  }
+  function getEl(ch) {
+    const cho = getCho(ch);
+    if (!cho) return null;
+    if ("ㄱㄲㅋ".indexOf(cho) >= 0) return "木";
+    if ("ㄴㄷㄸㄹㅌ".indexOf(cho) >= 0) return "火";
+    if ("ㅇㅎ".indexOf(cho) >= 0) return "土";
+    if ("ㅅㅆㅈㅉㅊ".indexOf(cho) >= 0) return "金";
+    if ("ㅁㅂㅃㅍ".indexOf(cho) >= 0) return "水";
+    return null;
+  }
+  function readingOf(h, isFirst) {
+    const e = h.e;
+    if (isFirst && DUEUM[e]) return DUEUM[e];
+    return e;
+  }
+  function relType(a, b) {
+    if (!a || !b || a === b) return { key: "bh", word: "비화", arrow: "=" };
+    if (SANGSAENG[a] === b) return { key: "ss", word: "상생", arrow: "↗" };
+    if (SANGSAENG[b] === a) return { key: "ss", word: "상생", arrow: "↙" };
+    if (SANGGUK[a] === b || SANGGUK[b] === a) return { key: "sg", word: "상극", arrow: "✕" };
+    return { key: "bh", word: "비화", arrow: "=" };
+  }
+  function suriInfo(raw) {
+    const n = ((Math.max(1, raw) - 1) % 81) + 1;
+    if (GOOD_NUMS.has(n)) return { raw: raw, n: n, key: "g", label: "길(吉)", short: "길", sym: "吉", desc: SURI_HINTS[n] || "안정·발전에 우호적인 수" };
+    if (MID_NUMS.has(n)) return { raw: raw, n: n, key: "m", label: "반길(평)", short: "평", sym: "平", desc: "장점과 부침이 공존 — 선택과 환경 관리가 관건" };
+    return { raw: raw, n: n, key: "w", label: "주의(흉)", short: "주의", sym: "凶", desc: "변동·에너지 소모가 잦기 쉬운 수로 분류" };
+  }
+
+  function evalName(S, g1, g2) {
+    const e1 = readingOf(g1, true);
+    const e2 = readingOf(g2, false);
+    const full = S.hangul + e1 + e2;
+    const hanja = (S.hanja || "") + g1.c + g2.c;
+    const four = [
+      { k: "won", label: "원격", sub: "초년", raw: g1.s + g2.s },
+      { k: "hyeong", label: "형격", sub: "청년", raw: S.s + g1.s },
+      { k: "i", label: "이격", sub: "중년", raw: S.s + g2.s },
+      { k: "jeong", label: "정격", sub: "말년·총운", raw: S.s + g1.s + g2.s }
+    ].map(f => {
+      const info = suriInfo(f.raw);
+      return { k: f.k, label: f.label, sub: f.sub, raw: f.raw, n: info.n, key: info.key, label2: info.label, short: info.short, sym: info.sym, desc: info.desc };
+    });
+    let suriScore = 0, goodCnt = 0, midCnt = 0, badCnt = 0;
+    four.forEach(f => {
+      if (f.key === "g") { suriScore += 15; goodCnt++; }
+      else if (f.key === "m") { suriScore += 7; midCnt++; }
+      else badCnt++;
+    });
+    const els = [getEl(S.hangul[0]), getEl(e1[0]), getEl(e2[0])];
+    const trans = [relType(els[0], els[1]), relType(els[1], els[2])];
+    let pronScore = 0;
+    trans.forEach(t => { if (t.key === "ss") pronScore += 12; else if (t.key === "bh") pronScore += 4; });
+    const par = [S.s % 2, g1.s % 2, g2.s % 2].map(p => (p ? "陽" : "陰"));
+    const yang = par.filter(x => x === "陽").length;
+    let yyScore, yyText, yyShort;
+    if (yang === 0 || yang === 3) {
+      yyScore = 2; yyShort = "치우침";
+      yyText = yang === 3 ? "전양(全陽) — 한쪽으로 치우침" : "전음(全陰) — 한쪽으로 치우침";
+    } else if (par[0] !== par[1] && par[1] !== par[2]) {
+      yyScore = 16; yyShort = "조화"; yyText = "음양 조화 — 음·양이 번갈아";
+    } else {
+      yyScore = 10; yyShort = "배합"; yyText = "음양 배합 — 무난";
+    }
+    const score = suriScore + pronScore + yyScore;
+    let gr;
+    if (score >= 90) gr = { key: "g", short: "대길", label: "대길 — 매우 좋음" };
+    else if (score >= 76) gr = { key: "g", short: "길함", label: "길함 — 추천" };
+    else if (score >= 58) gr = { key: "m", short: "무난", label: "무난 — 참고" };
+    else gr = { key: "w", short: "보완", label: "보완 참고" };
+    const flowText = `${EL_SHORT[els[0]] || "?"}→${EL_SHORT[els[1]] || "?"} ${trans[0].word} · ${EL_SHORT[els[1]] || "?"}→${EL_SHORT[els[2]] || "?"} ${trans[1].word}`;
+    return { full: full, hanja: hanja, e1: e1, e2: e2, four: four, els: els, trans: trans, par: par, suriScore: suriScore, pronScore: pronScore, yyScore: yyScore, score: score, goodCnt: goodCnt, midCnt: midCnt, badCnt: badCnt, gr: gr, yyText: yyText, yyShort: yyShort, flowText: flowText };
+  }
+
+  function flowHtml(ev) {
+    let h = "";
+    h += `<span class="el el-${ev.els[0]}">${esc(ev.full[0])}<small>${EL_SHORT[ev.els[0]] || ""}</small></span>`;
+    h += `<span class="rel ${ev.trans[0].key}">${ev.trans[0].word} ${ev.trans[0].arrow}</span>`;
+    h += `<span class="el el-${ev.els[1]}">${esc(ev.e1)}<small>${EL_SHORT[ev.els[1]] || ""}</small></span>`;
+    h += `<span class="rel ${ev.trans[1].key}">${ev.trans[1].word} ${ev.trans[1].arrow}</span>`;
+    h += `<span class="el el-${ev.els[2]}">${esc(ev.e2)}<small>${EL_SHORT[ev.els[2]] || ""}</small></span>`;
+    h += `<span class="yy">음양 ${ev.par.join("")} · ${ev.yyShort}</span>`;
+    return h;
+  }
+
+  function suriRowHtml(ev) {
+    return ev.four.map(f => `<div class="suri ${f.key}" title="${esc(f.label2)} — ${esc(f.desc)}"><em>${f.label}</em><b>${f.n}</b><span>${f.sym}</span></div>`).join("");
+  }
+
+  function formatDate(d) {
+    return `${d.getFullYear()}년 ${d.getMonth() + 1}월 ${d.getDate()}일`;
+  }
+
+  // ---------- 상태 ----------
+  const KEY = "tj_baby_naming_v1";
+  const DEFAULT_STATE = { surnameIdx: 2, custom: null, gender: "전체", source: "전체", recLimit: 12, cands: [], pick: { mid: null, end: null } };
+  let state = JSON.parse(JSON.stringify(DEFAULT_STATE));
+
+  function surnameFromRow(row) {
+    const hj = HANJA[row[1]];
+    return { hangul: row[0], hanja: row[1], s: +row[2], mean: hj ? hj.m : "성씨" };
+  }
+  function getS() {
+    if (state.surnameIdx === -1) {
+      const c = state.custom || {};
+      const hanja = c.hanja || "";
+      return { hangul: c.hangul || "", hanja: hanja, s: c.s || 0, mean: hanja ? ((HANJA[hanja] && HANJA[hanja].m) || "성씨") : "성씨" };
+    }
+    const row = SURNAMES[state.surnameIdx] || SURNAMES[0];
+    return surnameFromRow(row);
+  }
+  function validS(S) {
+    return !!(S && S.hangul && S.hangul.length === 1 && getEl(S.hangul) && S.s >= 1 && S.s <= 40);
+  }
+  function candKey(S, c1, c2) {
+    return [S.hangul, S.hanja || "", S.s, c1, c2].join("|");
+  }
+
+  function save() {
+    try {
+      localStorage.setItem(KEY, JSON.stringify({
+        surnameIdx: state.surnameIdx, custom: state.custom, gender: state.gender, source: state.source,
+        cands: state.cands, pick: state.pick
+      }));
+    } catch (e) {}
+  }
+  function load() {
+    try {
+      const raw = localStorage.getItem(KEY);
+      if (!raw) return;
+      const o = JSON.parse(raw);
+      if (!o || typeof o !== "object") return;
+      if (typeof o.surnameIdx === "number" && (o.surnameIdx === -1 || (o.surnameIdx >= 0 && o.surnameIdx < SURNAMES.length))) state.surnameIdx = o.surnameIdx;
+      if (o.custom && typeof o.custom === "object") state.custom = { hangul: o.custom.hangul || "", hanja: o.custom.hanja || "", s: +o.custom.s || 0 };
+      if (["전체", "남", "여", "중"].indexOf(o.gender) >= 0) state.gender = o.gender;
+      if (["전체", "인물", "감각"].indexOf(o.source) >= 0) state.source = o.source;
+      if (Array.isArray(o.cands)) {
+        state.cands = o.cands.filter(c => c && c.S && Array.isArray(c.h) && c.h.length === 2 && HANJA[c.h[0]] && HANJA[c.h[1]]).slice(0, 5).map(c => ({
+          S: { hangul: c.S.hangul || "", hanja: c.S.hanja || "", s: +c.S.s || 0, mean: c.S.mean || "" },
+          h: [c.h[0], c.h[1]], note: c.note || ""
+        }));
+      }
+      if (o.pick && typeof o.pick === "object") {
+        state.pick = {
+          mid: o.pick.mid && HANJA[o.pick.mid] ? o.pick.mid : null,
+          end: o.pick.end && HANJA[o.pick.end] ? o.pick.end : null
+        };
+      }
+    } catch (e) {}
+  }
+
+  // ---------- 토스트 ----------
+  let toastTimer = null;
+  function toast(msg) {
+    const t = document.getElementById("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.remove("show"), 2600);
+  }
+
+  // ---------- 노트 ----------
+  function autoNote(g1, g2) {
+    return `직접 조합한 이름 — ${g1.c}(${g1.m})·${g2.c}(${g2.m})의 뜻을 담았습니다.`;
+  }
+  function noteForCode(c1, c2) {
+    for (let i = 0; i < FIGURES.length; i++) {
+      const f = FIGURES[i];
+      if (f.h[0] === c1 && f.h[1] === c2) return f.why;
+    }
+    for (let j = 0; j < MODERN.length; j++) {
+      const m = MODERN[j];
+      if (m.h[0] === c1 && m.h[1] === c2) {
+        const g1 = HANJA[c1], g2 = HANJA[c2];
+        return `요즘 감각의 인기 조합 — ${g1.c}(${g1.m})·${g2.c}(${g2.m})의 뜻을 담았습니다.`;
+      }
+    }
+    return autoNote(HANJA[c1], HANJA[c2]);
+  }
+
+  // ---------- 1단계: 성씨 ----------
+  const selSurname = document.getElementById("surnameSelect");
+  function buildSurnameSelect() {
+    let html = "";
+    SURNAMES.forEach((row, i) => {
+      html += `<option value="${i}">${row[0]} (${row[1]}) · ${row[2]}획</option>`;
+    });
+    html += `<option value="-1">직접 입력 (성씨·한자·획수 직접 설정)</option>`;
+    selSurname.innerHTML = html;
+  }
+  function syncSurnameUI() {
+    selSurname.value = String(state.surnameIdx);
+    const customBox = document.getElementById("customSurname");
+    if (state.surnameIdx === -1) {
+      customBox.classList.remove("hidden");
+      const c = state.custom || { hangul: "", hanja: "", s: 0 };
+      document.getElementById("customHangul").value = c.hangul || "";
+      document.getElementById("customHanja").value = c.hanja || "";
+      document.getElementById("customStrokes").value = c.s ? c.s : "";
+    } else {
+      customBox.classList.add("hidden");
+    }
+    renderSurnameInfo();
+  }
+  function renderSurnameInfo() {
+    const S = getS();
+    const box = document.getElementById("surnameInfo");
+    if (state.surnameIdx === -1 && !S.hangul) {
+      box.innerHTML = `<div style="font-size:13px;color:var(--quiet);line-height:1.5">성씨 한글 1자(예: 박)와 원획수(예: 6)를 입력해 주세요. 한자는 비워 두어도 됩니다.</div>`;
+      return;
+    }
+    const el = getEl(S.hangul[0]);
+    const yy = S.s ? (S.s % 2 ? "陽 · 홀수" : "陰 · 짝수") : "-";
+    box.innerHTML = `
+      <div class="sinfo-char" title="${esc(S.hanja || S.hangul)} ${esc(S.hangul)} — ${esc(S.mean)}"><b>${esc(S.hanja || S.hangul)}</b><span>${esc(S.hangul)}</span></div>
+      <div class="sinfo-grid">
+        <div><em>원획수</em><strong>${S.s ? S.s + "획" : "-"}</strong></div>
+        <div><em>음양</em><strong>${yy}</strong></div>
+        <div><em>발음오행</em><strong>${el ? EL_LONG[el] : "-"}</strong></div>
+      </div>`;
+  }
+
+  selSurname.addEventListener("change", () => {
+    state.surnameIdx = parseInt(selSurname.value, 10);
+    if (state.surnameIdx === -1 && !state.custom) state.custom = { hangul: "", hanja: "", s: 0 };
+    save();
+    syncSurnameUI();
+    refreshSurnameDeps(true);
+  });
+  function onCustomInput() {
+    const h = document.getElementById("customHangul").value.replace(/[^가-힣]/g, "").slice(0, 1);
+    const hj = document.getElementById("customHanja").value.replace(/[^\u4e00-\u9fff]/g, "").slice(0, 1);
+    let s = parseInt(document.getElementById("customStrokes").value, 10);
+    if (isNaN(s) || s < 1) s = 0;
+    if (s > 40) s = 40;
+    state.custom = { hangul: h, hanja: hj, s: s };
+    if (hj && HANJA[hj] && !document.getElementById("customStrokes").value) {
+      // 한자를 넣었고 획수가 비어 있으면 사전에서 자동 보완
+      state.custom.s = HANJA[hj].s;
+      document.getElementById("customStrokes").value = HANJA[hj].s;
+    }
+    save();
+    renderSurnameInfo();
+    refreshSurnameDeps(true);
+  }
+  ["customHangul", "customHanja", "customStrokes"].forEach(id => {
+    document.getElementById(id).addEventListener("input", onCustomInput);
+  });
+
+  // ---------- 2단계: 추천 ----------
+  function buildRecs() {
+    const S = getS();
+    const g = state.gender, src = state.source;
+    const out = [];
+    FIGURES.forEach(f => {
+      if (g !== "전체" && f.sex !== g) return;
+      if (src !== "전체" && src !== "인물") return;
+      const g1 = HANJA[f.h[0]], g2 = HANJA[f.h[1]];
+      if (!g1 || !g2) return;
+      out.push({ src: "인물", sex: f.sex, g1: g1, g2: g2, ev: evalName(S, g1, g2), note: f.why, who: f.w, role: f.r });
+    });
+    MODERN.forEach(m => {
+      if (g !== "전체" && m.sex !== g) return;
+      if (src !== "전체" && src !== "감각") return;
+      const g1 = HANJA[m.h[0]], g2 = HANJA[m.h[1]];
+      if (!g1 || !g2) return;
+      out.push({ src: "감각", sex: m.sex, g1: g1, g2: g2, ev: evalName(S, g1, g2), note: `요즘 감각의 인기 조합 — ${g1.c}(${g1.m})·${g2.c}(${g2.m})의 뜻을 담았습니다.`, who: "", role: "현대 감각 인기 조합" });
+    });
+    out.sort((a, b) => b.ev.score - a.ev.score || b.ev.goodCnt - a.ev.goodCnt || a.ev.full.localeCompare(b.ev.full, "ko"));
+    return out;
+  }
+  const SEX_LABEL = { 남: "남아", 여: "여아", 중: "중성" };
+  function recCardHtml(r, S) {
+    const inList = state.cands.some(c => candKey(c.S, c.h[0], c.h[1]) === candKey(S, r.g1.c, r.g2.c));
+    const meta = r.src === "인물" ? `${r.who} · ${r.role}` : r.role;
+    return `<article class="rec ${inList ? "is-in" : ""}">
+      <div class="rec-top">
+        <div style="min-width:0">
+          <div class="rec-name">${esc(r.ev.full)}<span class="hj">${esc(r.ev.hanja)}</span></div>
+          <div class="rec-meta"><span class="tag ${r.src === "감각" ? "src-modern" : ""}">${r.src === "인물" ? "인물" : "감각"} · ${esc(meta)}</span><span class="tag sex">${SEX_LABEL[r.sex] || r.sex}</span></div>
+        </div>
+        <div class="score-ring ${r.ev.gr.key}" title="종합 ${r.ev.score}점 (만점 100)"><span><b>${r.ev.score}</b><small>${r.ev.gr.short}</small></span></div>
+      </div>
+      <div class="suri-row">${suriRowHtml(r.ev)}</div>
+      <div class="flow">${flowHtml(r.ev)}</div>
+      <p class="rec-note">${esc(r.note)}</p>
+      <div class="rec-foot">
+        <span class="grade ${r.ev.gr.key}">${esc(r.ev.gr.label)}</span>
+        <button type="button" class="btn-add ${inList ? "added" : ""}" data-add="${r.g1.c}${r.g2.c}">${inList ? "✓ 담김" : "＋ 후보 담기"}</button>
+      </div>
+    </article>`;
+  }
+  function renderRecs(reset) {
+    if (reset !== false) state.recLimit = 12;
+    const listEl = document.getElementById("recList");
+    const moreBtn = document.getElementById("moreRecBtn");
+    const countEl = document.getElementById("recCount");
+    const S = getS();
+    if (!validS(S)) {
+      listEl.innerHTML = `<div class="cand-empty">성씨 한글 1자와 원획수를 먼저 올바르게 입력해 주세요.</div>`;
+      moreBtn.classList.add("hidden");
+      countEl.textContent = "";
+      return;
+    }
+    moreBtn.classList.remove("hidden");
+    const all = buildRecs();
+    const shown = all.slice(0, state.recLimit);
+    listEl.innerHTML = shown.length ? shown.map(r => recCardHtml(r, S)).join("") : `<div class="cand-empty">조건에 맞는 이름이 없습니다. 필터를 바꿔 보세요.</div>`;
+    countEl.textContent = `${all.length}개 후보 중 ${shown.length}개 표시 · 점수(4격 60 + 발음오행 24 + 음양 16) 높은 순`;
+    if (all.length > state.recLimit) {
+      moreBtn.classList.remove("disabled", "hidden");
+      moreBtn.textContent = `더 보기 (${all.length - state.recLimit}개 더)`; 
+    } else {
+      moreBtn.classList.add("disabled");
+      moreBtn.textContent = "모두 표시했습니다";
+    }
+  }
+  document.getElementById("moreRecBtn").addEventListener("click", () => {
+    state.recLimit += 12;
+    renderRecs(false);
+  });
+  document.getElementById("genderFilter").addEventListener("click", e => {
+    const b = e.target.closest("button[data-g]");
+    if (!b) return;
+    state.gender = b.dataset.g;
+    document.querySelectorAll("#genderFilter .chip").forEach(c => c.classList.toggle("active", c === b));
+    save(); renderRecs(true);
+  });
+  document.getElementById("sourceFilter").addEventListener("click", e => {
+    const b = e.target.closest("button[data-src]");
+    if (!b) return;
+    state.source = b.dataset.src;
+    document.querySelectorAll("#sourceFilter .chip").forEach(c => c.classList.toggle("active", c === b));
+    save(); renderRecs(true);
+  });
+  document.getElementById("recList").addEventListener("click", e => {
+    const b = e.target.closest("button[data-add]");
+    if (!b) return;
+    const code = b.dataset.add;
+    addCandidate(code[0], code[1], noteForCode(code[0], code[1]));
+  });
+
+  // ---------- 3단계: 직접 조합기 ----------
+  function fillCombinerSelects(slot) {
+    const strokeSel = document.getElementById(slot === "mid" ? "strokeMid" : "strokeEnd");
+    const choSel = document.getElementById(slot === "mid" ? "choMid" : "choEnd");
+    const strokes = Array.from(new Set(DB_LIST.map(h => h.s))).sort((a, b) => a - b);
+    strokeSel.innerHTML = `<option value="">획수 전체</option>` + strokes.map(n => `<option value="${n}">${n}획</option>`).join("");
+    const chos = CHOSUNG.filter(c => DB_LIST.some(h => getCho(h.e[0]) === c));
+    choSel.innerHTML = `<option value="">초성 전체</option>` + chos.map(c => `<option value="${c}">${c} (${EL_SHORT[getEl(c)] || ""})</option>`).join("");
+  }
+  function renderGrid(slot) {
+    const q = document.getElementById(slot === "mid" ? "searchMid" : "searchEnd").value.trim().toLowerCase();
+    const elem = document.getElementById(slot === "mid" ? "elemMid" : "elemEnd").value;
+    const stroke = document.getElementById(slot === "mid" ? "strokeMid" : "strokeEnd").value;
+    const cho = document.getElementById(slot === "mid" ? "choMid" : "choEnd").value;
+    const picked = state.pick[slot];
+    const grid = document.getElementById(slot === "mid" ? "gridMid" : "gridEnd");
+    const items = DB_LIST.filter(h => {
+      if (elem && h.o !== elem) return false;
+      if (stroke && String(h.s) !== stroke) return false;
+      if (cho && getCho(h.e[0]) !== cho) return false;
+      if (q) {
+        const hay = (h.c + " " + h.e + " " + h.m).toLowerCase();
+        if (hay.indexOf(q) < 0) return false;
+      }
+      return true;
+    }).sort((a, b) => a.s - b.s || a.e.localeCompare(b.e, "ko"));
+    if (!items.length) {
+      grid.innerHTML = `<div class="grid-empty">조건에 맞는 한자가 없습니다. 검색어나 필터를 바꿔 보세요.</div>`;
+    } else {
+      grid.innerHTML = items.map(h => `<button type="button" class="hchip ${picked === h.c ? "sel" : ""}" data-c="${h.c}" title="${esc(h.c)} ${esc(h.e)} — ${esc(h.m)} (${h.s}획 · 자원오행 ${h.o})"><b>${h.c}</b><span>${esc(h.e)}</span><i>${h.s}획</i></button>`).join("");
+    }
+    const pk = picked ? HANJA[picked] : null;
+    document.getElementById(slot === "mid" ? "pickedMid" : "pickedEnd").textContent = pk ? `${pk.c} ${readingOf(pk, slot === "mid")} · ${pk.s}획` : "";
+  }
+  function bindPicker(slot) {
+    const idSuffix = slot === "mid" ? "Mid" : "End";
+    const searchEl = document.getElementById("search" + idSuffix);
+    searchEl.addEventListener("input", () => renderGrid(slot));
+    searchEl.addEventListener("search", () => renderGrid(slot));
+    ["elem" + idSuffix, "stroke" + idSuffix, "cho" + idSuffix].forEach(id => {
+      document.getElementById(id).addEventListener("change", () => renderGrid(slot));
+    });
+    document.getElementById("grid" + idSuffix).addEventListener("click", e => {
+      const b = e.target.closest("button[data-c]");
+      if (!b) return;
+      const c = b.dataset.c;
+      state.pick[slot] = (state.pick[slot] === c) ? null : c;
+      save();
+      renderGrid(slot);
+      renderCombo();
+    });
+  }
+  function renderCombo() {
+    const box = document.getElementById("comboResult");
+    const S = getS();
+    const m = state.pick.mid ? HANJA[state.pick.mid] : null;
+    const e = state.pick.end ? HANJA[state.pick.end] : null;
+    if (!validS(S)) { box.innerHTML = `<div class="combo-empty">성씨를 먼저 올바르게 입력해 주세요.</div>`; return; }
+    if (!m || !e) {
+      box.innerHTML = `<div class="combo-empty">${(!m && !e) ? "가운데 글자와 끝 글자를 차례로 골라 주세요." : (!m ? "가운데 글자를 골라 주세요." : "끝 글자를 골라 주세요.")}</div>`;
+      return;
+    }
+    const ev = evalName(S, m, e);
+    const inList = state.cands.some(c => candKey(c.S, c.h[0], c.h[1]) === candKey(S, m.c, e.c));
+    box.innerHTML = `<div class="combo-card">
+      <div class="combo-head">
+        <span class="combo-name">${esc(ev.full)}</span>
+        <span class="combo-hanja">${esc(ev.hanja)}</span>
+        <span class="score-ring ${ev.gr.key}" style="margin-left:auto" title="종합 ${ev.score}점 (만점 100)"><span><b>${ev.score}</b><small>${ev.gr.short}</small></span></span>
+      </div>
+      <div class="suri-row">${suriRowHtml(ev)}</div>
+      <div class="flow">${flowHtml(ev)}</div>
+      <p class="combo-mean"><b>한자 뜻</b> — ${m.c}(${esc(m.e)}): ${esc(m.m)} · ${m.s}획 · 자원오행 ${EL_LONG[m.o]} / ${e.c}(${esc(e.e)}): ${esc(e.m)} · ${e.s}획 · 자원오행 ${EL_LONG[e.o]}</p>
+      <p class="combo-mean"><b>4격 풀이</b> — ${ev.four.map(f => `${f.label} ${f.n}수 ${esc(f.label2)}(${esc(f.desc)})`).join(" · ")}</p>
+      <div class="rec-foot">
+        <span class="grade ${ev.gr.key}">${esc(ev.gr.label)}</span>
+        <button type="button" class="btn-add ${inList ? "added" : ""}" data-add-combo="1">${inList ? "✓ 담김" : "＋ 후보 담기"}</button>
+      </div>
+    </div>`;
+  }
+  document.getElementById("comboResult").addEventListener("click", e => {
+    if (!e.target.closest("[data-add-combo]")) return;
+    if (!state.pick.mid || !state.pick.end) return;
+    addCandidate(state.pick.mid, state.pick.end, noteForCode(state.pick.mid, state.pick.end));
+  });
+
+  // ---------- 후보 ----------
+  function addCandidate(c1, c2, note) {
+    const g1 = HANJA[c1], g2 = HANJA[c2];
+    if (!g1 || !g2) return;
+    const S = getS();
+    if (!validS(S)) { toast("성씨를 먼저 올바르게 입력해 주세요."); return; }
+    if (state.cands.length >= 5) { toast("후보는 최대 5개까지 담을 수 있어요. 먼저 하나를 지워 주세요."); return; }
+    const key = candKey(S, c1, c2);
+    if (state.cands.some(c => candKey(c.S, c.h[0], c.h[1]) === key)) { toast("이미 후보에 담긴 이름입니다."); return; }
+    state.cands.push({
+      S: { hangul: S.hangul, hanja: S.hanja, s: S.s, mean: S.mean },
+      h: [c1, c2], note: note || autoNote(g1, g2)
+    });
+    save();
+    renderRecs(false);
+    renderCombo();
+    renderCandidates();
+    renderPrint();
+    toast(`후보에 담았습니다 (${state.cands.length}/5)`);
+  }
+  function candidateRows() {
+    return state.cands.map(c => {
+      const g1 = HANJA[c.h[0]], g2 = HANJA[c.h[1]];
+      return { S: c.S, g1: g1, g2: g2, ev: evalName(c.S, g1, g2), note: c.note || autoNote(g1, g2) };
+    });
+  }
+  function renderCandidates() {
+    const area = document.getElementById("candArea");
+    const rows = candidateRows();
+    if (!rows.length) {
+      area.innerHTML = `<div class="cand-empty">아직 담긴 후보가 없습니다.<br>2단계 추천이나 3단계 직접 조합에서 <b>‘＋ 후보 담기’</b>를 눌러 최대 5개까지 나란히 비교해 보세요.</div>`;
+      return;
+    }
+    let html = `<div class="cmp-scroll"><table class="cmp"><thead><tr><th>이름</th><th>원격</th><th>형격</th><th>이격</th><th>정격</th><th>발음오행</th><th>음양</th><th>점수</th><th></th></tr></thead><tbody>`;
+    rows.forEach((r, i) => {
+      html += `<tr>
+        <td class="nm">${esc(r.ev.full)}<small>${esc(r.ev.hanja)}</small></td>
+        ${r.ev.four.map(f => `<td class="${f.key}" title="${esc(f.label2)} — ${esc(f.desc)}"><span class="v">${f.n}</span> ${f.sym}</td>`).join("")}
+        <td>${r.ev.trans.map(t => `<span class="rel ${t.key}" style="display:inline-block;margin:1px 0">${t.word}</span>`).join(" ")}</td>
+        <td>${r.ev.par.join("")}</td>
+        <td class="sc grade ${r.ev.gr.key}">${r.ev.score}</td>
+        <td><button type="button" class="btn-del" data-del="${i}" aria-label="${esc(r.ev.full)} 후보 지우기">✕</button></td>
+      </tr>`;
+    });
+    html += `</tbody></table></div>
+      <p class="legend">4격 숫자 옆 吉=길(좋음) · 平=반길(평) · 凶=주의. 점수 = 4격(60) + 발음오행(24) + 음양(16), 만점 100.<br>표는 좌우로 넘겨 발음오행·음양·점수까지 볼 수 있습니다.</p>
+      <ol class="cand-notes">${rows.map(r => `<li><b>${esc(r.ev.full)}</b> (${esc(r.ev.hanja)}) — ${esc(r.note)}</li>`).join("")}</ol>`;
+    area.innerHTML = html;
+  }
+  document.getElementById("candArea").addEventListener("click", e => {
+    const b = e.target.closest("button[data-del]");
+    if (!b) return;
+    const idx = parseInt(b.dataset.del, 10);
+    if (isNaN(idx) || !state.cands[idx]) return;
+    const removed = candidateRows()[idx].ev.full;
+    state.cands.splice(idx, 1);
+    save();
+    renderRecs(false); renderCombo(); renderCandidates(); renderPrint();
+    toast(`${removed} 후보를 지웠습니다.`);
+  });
+
+  // ---------- A4 작명서 (인쇄용) ----------
+  function charsSpaced(s) { return Array.from(s).join(" "); }
+  function renderPrint() {
+    const el = document.getElementById("printSheet");
+    const rows = candidateRows();
+    if (!rows.length) { el.innerHTML = ""; return; }
+    const S = rows[0].S;
+    const today = formatDate(new Date());
+    const sEl = getEl(S.hangul[0]);
+    const cards = rows.map((r, i) => `
+      <section class="ps-cand">
+        <div class="ps-cand-head">
+          <span class="ps-no">후보 ${i + 1}</span>
+          <strong class="ps-name">${esc(charsSpaced(r.ev.full))}</strong>
+          <span class="ps-hanja">${esc(r.ev.hanja)}</span>
+          <span class="ps-score">종합 ${r.ev.score}점 · ${esc(r.ev.gr.label)}</span>
+        </div>
+        <div class="ps-suri-grid">
+          ${r.ev.four.map(f => `<div class="ps-suri ${f.key}"><span class="lbl">${f.label}(${f.sub})</span><b class="num">${f.n}수</b><span class="gr">${f.sym}</span></div>`).join("")}
+        </div>
+        <div class="ps-line"><b>음양</b> ${r.ev.par.join(" · ")} — ${esc(r.ev.yyText)} &nbsp;|&nbsp; <b>발음오행</b> ${esc(r.ev.flowText)}</div>
+        <div class="ps-line"><b>한자 뜻</b> ${esc(r.g1.c)}(${esc(r.g1.m)}) · ${esc(r.g2.c)}(${esc(r.g2.m)})</div>
+        <div class="ps-line"><b>추천 유래</b> ${esc(r.note)}</div>
+        <div class="ps-line"><b>4격 풀이</b> ${r.ev.four.map(f => `${f.label} ${f.n}수 ${esc(f.label2)}(${esc(f.desc)})`).join(" / ")}</div>
+      </section>`).join("");
+    el.innerHTML = `<div class="ps">
+      <header class="ps-head">
+        <div class="ps-label">출생기념 · 무료 작명 재능기부</div>
+        <h1>태준선생 작명 재능기부</h1>
+        <h2>아기 이름 후보 작명서</h2>
+        <div class="ps-meta">
+          <span><b>성씨</b> ${esc(S.hangul)}(${esc(S.hanja || "-")}) · 원획 ${S.s}획 · 발음오행 ${sEl ? EL_LONG[sEl] : "-"}</span>
+          <span><b>발행일</b> ${today} · 후보 ${rows.length}개</span>
+        </div>
+      </header>
+      ${cards}
+      <div class="ps-disclaimer">본 작명서는 전통 성명학(81수리 원획법·음양·발음오행)을 참고용으로 정리한 무료 재능기부 자료입니다. 최종 결정은 가족과 함께 뜻과 부르기 좋은 어감을 기준으로 정하세요. 한자의 원획수는 강희자전 원획법을 따랐으며 쓰는 본관·자전에 따라 다를 수 있습니다.</div>
+      <footer class="ps-sign">
+        <div class="ps-sign-left">
+          <span class="ps-issued">태준선생 작명 재능기부 · 발행일 ${today}</span>
+          <span class="ps-signature">태준선생</span>
+          <span class="ps-url">https://pkh70837083.github.io/baby-naming/</span>
+          <span class="ps-yt">다음 무료 앱 소식 — 유튜브 <b>‘태준 선생’</b> 구독 · youtube.com/@taejun7499</span>
+        </div>
+        <div class="ps-seal">${SEAL_SVG}</div>
+      </footer>
+    </div>`;
+  }
+
+  // ---------- 이메일·카톡 공유 ----------
+  function buildMailText(rows) {
+    const lines = ["안녕하세요. ‘태준선생 작명 재능기부’로 살펴본 아기 이름 후보입니다.", ""];
+    lines.push(`■ 성씨: ${rows[0].S.hangul}(${rows[0].S.hanja || "-"}) · 원획 ${rows[0].S.s}획`);
+    lines.push("");
+    rows.forEach((r, i) => {
+      const f = r.ev.four.map(x => `${x.label} ${x.n} ${x.short}`).join(" / ");
+      lines.push(`${i + 1}. ${r.ev.full} (${r.ev.hanja}) — 종합 ${r.ev.score}점 · ${r.ev.gr.label}`);
+      lines.push(`   · 4격: ${f}`);
+      lines.push(`   · 발음오행: ${r.ev.flowText} / 음양: ${r.ev.par.join("")} (${r.ev.yyShort})`);
+      lines.push(`   · 한자: ${r.g1.c}(${r.g1.m}) · ${r.g2.c}(${r.g2.m})`);
+      lines.push(`   · 유래: ${r.note}`);
+      lines.push("");
+    });
+    lines.push("※ 전통 성명학(81수리 원획법·음양·발음오행)을 참고용으로 정리한 무료 재능기부 자료입니다. 최종 결정은 가족과 함께 뜻과 부르기 좋은 어감으로 정하세요.");
+    lines.push("▶ 무료 작명 앱: https://pkh70837083.github.io/baby-naming/");
+    return lines.join("\n");
+  }
+  function buildShortText(rows) {
+    const lines = ["👶 태준선생 작명 재능기부 — 아기 이름 후보", ""];
+    rows.forEach((r, i) => {
+      lines.push(`${i + 1}. ${r.ev.full} (${r.ev.hanja}) · 종합 ${r.ev.score}점`);
+      lines.push(`   ${r.ev.four.map(x => `${x.label} ${x.n}${x.sym}`).join(" · ")}`);
+      lines.push(`   발음오행 ${r.ev.trans[0].word}·${r.ev.trans[1].word} / 음양 ${r.ev.par.join("")}`);
+    });
+    lines.push("");
+    lines.push("무료 작명 앱 👉 https://pkh70837083.github.io/baby-naming/");
+    lines.push("(전통 성명학 참고용 · 로그인 없음 · 개인정보 전송 없음)");
+    return lines.join("\n");
+  }
+  async function copyText(text) {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(text);
+        return true;
+      }
+    } catch (e) {}
+    try {
+      const ta = document.createElement("textarea");
+      ta.value = text; ta.style.position = "fixed"; ta.style.top = "-1000px"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.focus(); ta.select();
+      let ok = false;
+      try { ok = document.execCommand("copy"); } catch (e2) {}
+      ta.remove();
+      return ok;
+    } catch (e3) { return false; }
+  }
+
+  document.getElementById("printBtn").addEventListener("click", () => {
+    if (!state.cands.length) { toast("먼저 후보를 담아 주세요."); return; }
+    renderPrint();
+    setTimeout(() => window.print(), 40);
+  });
+  document.getElementById("mailBtn").addEventListener("click", () => {
+    const rows = candidateRows();
+    if (!rows.length) { toast("먼저 후보를 담아 주세요."); return; }
+    const subject = `[태준선생 작명 재능기부] 아기 이름 후보 ${rows.length}개 작명서`;
+    let body = buildMailText(rows);
+    if (body.length > 1750) {
+      body = ["안녕하세요. ‘태준선생 작명 재능기부’로 살펴본 아기 이름 후보입니다.", ""]
+        .concat(rows.map((r, i) => `${i + 1}. ${r.ev.full} (${r.ev.hanja}) — 종합 ${r.ev.score}점 · ${r.ev.four.map(x => `${x.label} ${x.n} ${x.short}`).join(" / ")} · 음양 ${r.ev.par.join("")}`))
+        .concat(["", "▶ 무료 작명 앱: https://pkh70837083.github.io/baby-naming/"])
+        .join("\n");
+    }
+    window.location.href = "mailto:?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+  });
+  document.getElementById("copyBtn").addEventListener("click", async () => {
+    const rows = candidateRows();
+    if (!rows.length) { toast("먼저 후보를 담아 주세요."); return; }
+    const ok = await copyText(buildShortText(rows));
+    toast(ok ? "카톡 공유 문구를 복사했습니다. 카톡 대화창에 붙여넣으세요." : "복사에 실패했습니다. 후보 표를 길게 눌러 복사해 주세요.");
+  });
+
+  // ---------- 기록 지우기 ----------
+  document.getElementById("clearBtn").addEventListener("click", () => {
+    try { localStorage.removeItem(KEY); } catch (e) {}
+    state = JSON.parse(JSON.stringify(DEFAULT_STATE));
+    selSurname.value = String(state.surnameIdx);
+    document.querySelectorAll("#genderFilter .chip").forEach(c => c.classList.toggle("active", c.dataset.g === "전체"));
+    document.querySelectorAll("#sourceFilter .chip").forEach(c => c.classList.toggle("active", c.dataset.src === "전체"));
+    ["searchMid", "searchEnd"].forEach(id => { document.getElementById(id).value = ""; });
+    ["elemMid", "elemEnd", "strokeMid", "strokeEnd", "choMid", "choEnd"].forEach(id => { document.getElementById(id).value = ""; });
+    syncSurnameUI();
+    renderRecs(true);
+    renderGrid("mid"); renderGrid("end"); renderCombo();
+    renderCandidates(); renderPrint();
+    toast("브라우저에 저장된 기록을 모두 지웠습니다.");
+  });
+
+  // ---------- 성씨 변경 시 의존 화면 갱신 ----------
+  function refreshSurnameDeps(resetRecs) {
+    renderRecs(resetRecs !== false);
+    renderCombo();
+    renderPrint();
+  }
+
+  // ---------- 초기화 ----------
+  function init() {
+    document.querySelectorAll(".js-seal").forEach(el => { el.innerHTML = SEAL_SVG; });
+    load();
+    buildSurnameSelect();
+    fillCombinerSelects("mid");
+    fillCombinerSelects("end");
+    bindPicker("mid");
+    bindPicker("end");
+    syncSurnameUI();
+    document.querySelectorAll("#genderFilter .chip").forEach(c => c.classList.toggle("active", c.dataset.g === state.gender));
+    document.querySelectorAll("#sourceFilter .chip").forEach(c => c.classList.toggle("active", c.dataset.src === state.source));
+    renderRecs(true);
+    renderGrid("mid"); renderGrid("end");
+    renderCombo();
+    renderCandidates();
+    renderPrint();
+    window.addEventListener("beforeprint", renderPrint);
+  }
+  init();
+})();
+
+</script>
+</body>
+</html>
